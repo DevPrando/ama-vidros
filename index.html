@@ -1,0 +1,1654 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Vidraçaria em Itaquera | A.M.A Vidros</title>
+<meta name="description" content="Vidraçaria em Itaquera, Zona Leste de SP: box, espelhos, janelas, portas, sacadas e tampos. Nota 5,0 no Google (290 avaliações). Orçamento pelo WhatsApp (11) 94798-0013.">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark light">
+<!-- TROCAR pela URL final do GitHub Pages -->
+<link rel="canonical" href="https://devprando.github.io/ama-vidros/">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="A.M.A Vidros">
+<meta property="og:title" content="Vidraçaria em Itaquera | A.M.A Vidros">
+<meta property="og:description" content="Box, espelhos, janelas, portas e sacadas de vidro na Zona Leste. Nota 5,0 no Google. Orçamento pelo WhatsApp.">
+<meta property="og:url" content="https://devprando.github.io/ama-vidros/">
+<!-- TROCAR: coloque uma foto real 1200x630 em og.jpg -->
+<meta property="og:image" content="https://devprando.github.io/ama-vidros/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000'/%3E%3Crect x='14' y='12' width='36' height='40' rx='4' fill='none' stroke='%238FD3F4' stroke-width='4'/%3E%3Cpath d='M22 46L40 18' stroke='%238FD3F4' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js" crossorigin>
+<script>/* Se o aparelho tem WebGL, o título da abertura espera a cena 3D */(function(){try{var c=document.createElement('canvas');if(window.HTMLScriptElement&&HTMLScriptElement.supports&&HTMLScriptElement.supports('importmap')&&(c.getContext('webgl2')||c.getContext('webgl')))document.documentElement.classList.add('gl-wait')}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Permanent+Marker&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "https://devprando.github.io/ama-vidros/#negocio",
+  "name": "A.M.A Vidros",
+  "alternateName": "A.M.A Vidros - Vidraçaria em Itaquera - Zona Leste",
+  "description": "Vidraçaria em Itaquera, Zona Leste de São Paulo: box para banheiro, espelhos, janelas, portas de vidro, sacadas e fechamentos, guarda-corpo, tampos e bancadas.",
+  "url": "https://devprando.github.io/ama-vidros/",
+  "image": "https://devprando.github.io/ama-vidros/og.jpg",
+  "telephone": "+5511947980013",
+  "email": "amavidros@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "R. São Teodoro, 1070",
+    "addressLocality": "Itaquera, São Paulo",
+    "addressRegion": "SP",
+    "postalCode": "08290-005",
+    "addressCountry": "BR"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": -23.5400, "longitude": -46.4550 },
+  "areaServed": ["Itaquera","Guaianases","José Bonifácio","Artur Alvim","Cidade Líder","Parque do Carmo","São Mateus","Cidade Tiradentes","Itaim Paulista","São Miguel Paulista","Ermelino Matarazzo","Penha","Vila Matilde","Aricanduva","Sapopemba","Ponte Rasa","Zona Leste de São Paulo"],
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "bestRating": "5", "worstRating": "1", "reviewCount": "290" },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "17:30" }
+  ],
+  "sameAs": ["https://www.instagram.com/amavidrosoficial/","https://www.facebook.com/AmaVidros/","https://linktr.ee/amavidros"]
+}
+</script>
+
+<style>
+/* ============ Tokens (ver DESIGN.md) ============ */
+:root{
+  --preto:#000; --osso:#ECE8DD; --osso-2:#DCD6C7; --gelo:#8FD3F4; --wa:#25D366; --wa-ink:#04210F;
+  --ama:#1D5FA6; /* azul do letreiro da A.M.A, usado só na plaquinha do logo */
+  --tx-claro:#000; --tx-escuro:#F4F1EA;
+  --muda-claro:rgba(0,0,0,.66); --muda-escuro:rgba(255,255,255,.68);
+  --f-display:'Bricolage Grotesque','Arial Narrow',system-ui,sans-serif;
+  --f-mao:'Permanent Marker','Comic Sans MS',cursive;
+  --f-corpo:'Archivo',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --pad:clamp(1.25rem,4vw,3.5rem); --hdr:72px;
+  --ease:cubic-bezier(.7,0,.2,1); --out:cubic-bezier(.16,1,.3,1);
+  --focus:var(--gelo);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;color-scheme:dark light}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.lenis.lenis-stopped{overflow:hidden}
+body{margin:0;background:var(--preto);color:var(--tx-escuro);font:400 clamp(1rem,.35vw + .95rem,1.1rem)/1.55 var(--f-corpo);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,svg,canvas{display:block;max-width:100%}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:6px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:fixed;left:1rem;top:-5rem;z-index:100;background:var(--gelo);color:#000;padding:.9rem 1.2rem;border-radius:999px;font-weight:700;text-decoration:none;transition:top .2s}
+.skip:focus{top:1rem}
+
+.wrap{max-width:1560px;margin-inline:auto;padding-inline:var(--pad)}
+.display{font-family:var(--f-display);font-weight:800;font-variation-settings:"wdth" 75;letter-spacing:-.025em;line-height:.9;text-wrap:balance;margin:0}
+.h2{font-size:clamp(2.7rem,9.4vw,7.5rem)}
+.lead{font-size:clamp(1.1rem,1.5vw,1.35rem);max-width:44ch;margin:1.5rem 0 0;color:var(--muda-escuro)}
+.sec{position:relative;padding-block:clamp(5rem,11vw,10rem)}
+.sec--osso{background:var(--osso);color:var(--tx-claro);--focus:#000}
+.sec--osso .lead{color:var(--muda-claro)}
+.sec--preto{background:var(--preto);color:var(--tx-escuro)}
+.rev__h{font-size:1.05rem;font-weight:700;margin:0}
+.sec__head{max-width:62rem}
+
+/* grão sutil nas áreas escuras */
+.sec--preto::before,.hero::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* ============ Botões ============ */
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:.7rem;min-height:56px;padding:0 1.7rem;border-radius:999px;font-weight:700;font-size:1.02rem;text-decoration:none;border:1.5px solid transparent;cursor:pointer;white-space:nowrap;transition:transform .35s var(--out),background .25s,color .25s,border-color .25s;-webkit-tap-highlight-color:transparent}
+.btn svg{width:22px;height:22px;flex:none}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.55) 50%,transparent 65%);transform:translateX(-120%);transition:transform .8s var(--out);pointer-events:none}
+.btn:hover{transform:translateY(-2px)}
+.btn:hover::after{transform:translateX(120%)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn--wa{background:var(--wa);color:var(--wa-ink)}
+.btn--ghost{border-color:currentColor;background:transparent}
+.btn--ghost:hover{background:var(--osso);color:#000;border-color:var(--osso)}
+.sec--osso .btn--ghost:hover{background:#000;color:var(--osso);border-color:#000}
+.btn--dark{background:#000;color:var(--osso)}
+.btn--sm{min-height:48px;padding:0 1.25rem;font-size:.95rem}
+.btn[disabled]{opacity:.4;cursor:not-allowed}
+
+/* ============ Header ============ */
+.hdr{position:fixed;inset:0 0 auto 0;z-index:50;height:var(--hdr);display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-inline:var(--pad);color:#fff;border-bottom:1px solid transparent;transition:background .4s,border-color .4s,-webkit-backdrop-filter .4s,backdrop-filter .4s}
+.hdr.is-solid{background:rgba(0,0,0,.93);-webkit-backdrop-filter:blur(16px) saturate(1.3);backdrop-filter:blur(16px) saturate(1.3);border-color:rgba(255,255,255,.1)}
+.logo{display:inline-flex;align-items:center;text-decoration:none}
+.logo__plate{display:inline-flex;align-items:baseline;gap:.35rem;background:var(--osso);color:var(--ama);padding:.42rem .8rem .5rem;border-radius:8px;font-family:var(--f-display);line-height:1}
+.logo__plate b{font-weight:800;font-size:1.3rem;letter-spacing:.01em}
+.logo__plate i{font-weight:400;font-style:italic;font-size:1.1rem;color:#0b2f57}
+.nav{display:none;gap:clamp(1rem,2.2vw,2.2rem)}
+.nav a{text-decoration:none;font-weight:500;font-size:.98rem;padding:.5rem 0;background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repeat;transition:background-size .4s var(--out)}
+.nav a:hover{background-size:100% 2px}
+@media(min-width:980px){.nav{display:flex}}
+
+/* ============ Selo aberto ============ */
+.open{display:inline-flex;align-items:center;gap:.65rem;min-height:40px;padding:.3rem 1rem .3rem .8rem;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:rgba(0,0,0,.35);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);font-size:.92rem;font-weight:600;color:#fff}
+.open small{font-weight:400;opacity:.78;font-size:.88rem}
+.open .dot{position:relative;width:10px;height:10px;border-radius:50%;background:var(--wa);flex:none}
+.open .dot::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid var(--wa);animation:ping 1.8s infinite}
+.open.is-closed .dot{background:#ff6b5e}.open.is-closed .dot::after{display:none}
+.sec--osso .open{color:#000;background:rgba(0,0,0,.05);border-color:rgba(0,0,0,.3)}
+@keyframes ping{0%{transform:scale(.6);opacity:.9}100%{transform:scale(1.7);opacity:0}}
+
+/* ============ Hero (vidro de box embaçado, em 3D) ============ */
+.hero{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden;background:#060708;color:#fff;--focus:var(--gelo)}
+.hero.fog-on.is-3d{touch-action:pan-y}
+.hero__stage{position:absolute;inset:0}
+.hero__fallback{position:absolute;inset:0;background:radial-gradient(60% 45% at 86% 12%,rgba(143,211,244,.3),transparent 70%),radial-gradient(50% 40% at 4% 100%,rgba(255,186,118,.18),transparent 70%),linear-gradient(90deg,transparent 69.6%,rgba(143,211,244,.5) 70%,transparent 70.4%),#060708}
+.hero__gl{position:absolute;inset:0;opacity:0;transition:opacity 1.4s ease}
+.hero__gl canvas{position:absolute;inset:0;width:100%!important;height:100%!important}
+.hero.is-3d .hero__gl{opacity:1}
+.hero__scrim{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.72) 0,rgba(0,0,0,.2) 26%,transparent 42%),linear-gradient(to bottom,rgba(0,0,0,.5),transparent 16%);pointer-events:none}
+.hero__ui{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:space-between;padding:calc(var(--hdr) + 1rem) var(--pad) clamp(1.5rem,4vw,3rem);pointer-events:none}
+.hero__ui a,.hero__ui button{pointer-events:auto}
+.hero__top{display:flex;flex-wrap:wrap;gap:.7rem 1rem;align-items:flex-start;justify-content:space-between}
+.fog-hint{pointer-events:auto;display:flex;flex-direction:column;gap:.55rem;min-width:min(100%,19rem);padding:.85rem 1.1rem .8rem;border-radius:20px;background:rgba(0,0,0,.5);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.22);font-weight:600;font-size:.98rem;transition:opacity .6s,transform .6s var(--out)}
+.fog-hint__row{display:flex;align-items:baseline;justify-content:space-between;gap:1rem}
+.fog-hint b{font-family:var(--f-display);font-variation-settings:"wdth" 80;font-size:1.7rem;font-weight:800;line-height:1;min-width:3ch;text-align:right}
+.fog-hint__bar{height:3px;background:rgba(255,255,255,.22);border-radius:3px;overflow:hidden}
+.fog-hint__bar i{display:block;height:100%;width:var(--p,0%);background:var(--gelo)}
+.fog-hint button{align-self:flex-start;background:none;border:0;padding:.25rem 0;min-height:32px;font-weight:500;font-size:.88rem;text-decoration:underline;text-underline-offset:3px;cursor:pointer;opacity:.85}
+.hero.fog-done .fog-hint{opacity:0;transform:translateY(-10px);pointer-events:none}
+.hero__swipe{position:absolute;left:50%;top:46%;width:92px;height:92px;margin:-46px 0 0 -46px;border-radius:50%;border:2px solid rgba(255,255,255,.75);display:grid;place-items:center;pointer-events:none;animation:swipe 2.6s var(--ease) infinite;transition:opacity .5s}
+.hero__swipe::before{content:"";width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.85)}
+.hero.touched .hero__swipe,.hero.fog-done .hero__swipe{opacity:0}
+@keyframes swipe{0%,100%{transform:translateX(-70px) rotate(-10deg)}50%{transform:translateX(70px) rotate(10deg)}}
+.hero__title{font-size:clamp(3.6rem,15.5vw,7.5rem);max-width:12ch;color:#fff}
+.hero__kicker{margin:0;font-weight:600;font-size:clamp(1rem,1.4vw,1.2rem);max-width:46ch;text-shadow:0 1px 14px rgba(0,0,0,.6)}
+.hero:not(.is-3d) .hero__kicker{margin-bottom:1rem}
+.hero__cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:clamp(1.1rem,3vw,2.2rem)}
+.hero .btn--ghost{background:rgba(0,0,0,.28);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+@media(min-width:900px){.hero__bottom{display:grid;grid-template-columns:1fr auto;align-items:end;gap:2rem}.hero__cta{margin-top:0;flex-direction:column;align-items:stretch}}
+.gl-wait .hero__title{opacity:0}
+.hero.is-3d .hero__title{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hero:not(.is-3d) .fog-hint,.hero:not(.is-3d) .hero__swipe{display:none}
+
+/* ============ Serviços ============ */
+.svcs{list-style:none;margin:clamp(2.5rem,6vw,5rem) 0 0;padding:0;border-top:2px solid #000}
+.svcs li{border-bottom:2px solid #000}
+.svc{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1fr) 92px;grid-template-areas:"name thumb" "desc thumb" "price thumb";gap:.35rem 1rem;align-items:center;margin-inline:calc(var(--pad) * -1);padding:1.5rem var(--pad);text-decoration:none;color:inherit;overflow:hidden;transition:color .45s var(--ease);-webkit-tap-highlight-color:transparent}
+.svc::before{content:"";position:absolute;inset:0;z-index:-1;background:#000;transform:scaleY(0);transform-origin:50% 100%;transition:transform .55s var(--ease)}
+.svc:hover,.svc:focus-visible,.svc:active{color:var(--osso)}
+.svc:hover::before,.svc:focus-visible::before,.svc:active::before{transform:scaleY(1)}
+.svc:focus-visible{outline-offset:-6px;outline-color:var(--gelo)}
+.svc__name{grid-area:name;font-family:var(--f-display);font-variation-settings:"wdth" 75;font-weight:800;font-size:clamp(2.2rem,6vw,5rem);line-height:.92;letter-spacing:-.02em}
+.svc__desc{grid-area:desc;margin:0;color:var(--muda-claro);max-width:38ch;font-size:1rem;transition:color .45s}
+.svc:hover .svc__desc,.svc:focus-visible .svc__desc,.svc:active .svc__desc{color:var(--muda-escuro)}
+.svc__price{grid-area:price;font-weight:600;font-size:.95rem}
+.svc__price small{display:block;font-weight:400;opacity:.7;font-size:.8rem}
+.svc__thumb{grid-area:thumb;width:92px;height:92px;object-fit:cover;border-radius:14px}
+.svc__go{display:none}
+@media(min-width:900px) and (hover:hover) and (pointer:fine){
+  .svc{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr) 190px 56px;grid-template-areas:"name desc price go";padding-block:clamp(1.6rem,2.6vw,2.4rem)}
+  .svc__thumb{display:none}
+  .svc__go{display:grid;grid-area:go;place-items:center;width:56px;height:56px;border-radius:50%;border:1.5px solid currentColor;transition:transform .5s var(--out),background .3s,color .3s}
+  .svc__go svg{width:22px;height:22px}
+  .svc:hover .svc__go,.svc:focus-visible .svc__go{transform:rotate(-45deg);background:var(--gelo);color:#000;border-color:var(--gelo)}
+}
+.svcs__foot{margin:1.5rem 0 0;font-size:.9rem;color:var(--muda-claro);max-width:70ch}
+.follow{position:fixed;left:0;top:0;z-index:45;width:min(30vw,340px);aspect-ratio:4/5;border-radius:14px;overflow:hidden;pointer-events:none;opacity:0;clip-path:inset(12% 12% 12% 12% round 14px);transition:opacity .35s,clip-path .55s var(--out);will-change:transform}
+.follow.on{opacity:1;clip-path:inset(0 round 14px)}
+.follow img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.15);transition:opacity .3s,transform .7s var(--out)}
+.follow img.on{opacity:1;transform:scale(1)}
+.follow::after{content:"Render 3D de exemplo";position:absolute;left:10px;bottom:8px;font-size:.7rem;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.8)}
+@media(hover:none),(max-width:899px){.follow{display:none}}
+
+/* ============ Como funciona: trena ============ */
+.como{padding-bottom:0}
+.trena{position:relative;--len:300;--cm:clamp(4.4px,.8vw,11px);--case:clamp(92px,10vw,140px);--tape:clamp(48px,5vw,66px);--y:40%;padding-bottom:clamp(5rem,11vw,10rem)}
+.trena__case,.trena__tape,.trena__tip,.trena__label{display:none}
+.trena__steps{list-style:none;margin:clamp(2.5rem,6vw,4.5rem) auto 0;padding:0 var(--pad);max-width:1560px;display:grid;gap:2.6rem}
+@media(min-width:900px){.trena__steps{grid-template-columns:repeat(4,1fr);gap:2rem}}
+.tstep{position:relative;border-top:2px solid rgba(255,255,255,.22);padding-top:1.1rem}
+.tstep__n{display:block;font-family:var(--f-mao);font-size:clamp(3rem,5vw,4.4rem);line-height:.9;color:var(--gelo);transform:rotate(-6deg);transform-origin:0 100%;margin-bottom:.4rem}
+.tstep__at{display:block;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muda-escuro)}
+.tstep h3{font-family:var(--f-display);font-variation-settings:"wdth" 75;font-weight:800;font-size:clamp(1.9rem,3vw,2.7rem);line-height:.95;letter-spacing:-.015em;margin:.35rem 0 .7rem}
+.tstep p{margin:0;color:var(--muda-escuro);max-width:34ch}
+.trena.is-h{height:100vh;height:100svh;padding:0;overflow:hidden}
+.trena.is-h .trena__track{position:absolute;inset:0 auto 0 0;width:100%;will-change:transform}
+.trena.is-h .trena__label{display:flex;position:absolute;left:var(--pad);right:var(--pad);top:calc(var(--hdr) + 1.4rem);justify-content:space-between;gap:1rem;font-weight:600;font-size:.95rem;color:var(--muda-escuro);z-index:3}
+.trena__label b{color:#fff;font-variant-numeric:tabular-nums}
+.trena.is-h .trena__case{display:grid;place-items:center;position:absolute;left:var(--pad);top:var(--y);width:var(--case);height:var(--case);margin-top:calc(var(--case) / -2);border-radius:28%;background:radial-gradient(circle at 30% 25%,#34383b,#0b0b0c 62%);box-shadow:inset 0 0 0 2px rgba(255,255,255,.08),inset 0 -10px 24px rgba(0,0,0,.6),0 30px 60px rgba(0,0,0,.55);z-index:2}
+.trena__case span{font-family:var(--f-display);font-variation-settings:"wdth" 75;font-weight:800;color:var(--gelo);font-size:calc(var(--case) * .25);letter-spacing:-.01em}
+.trena__case::before{content:"";position:absolute;inset:18%;border-radius:50%;border:2px solid rgba(255,255,255,.08)}
+.trena__case::after{content:"";position:absolute;right:-6px;top:50%;width:14px;height:calc(var(--tape) + 12px);margin-top:calc((var(--tape) + 12px) / -2);border-radius:4px;background:#111;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14)}
+.trena.is-h .trena__tape{display:block;position:absolute;left:calc(var(--pad) + var(--case) - 4px);top:var(--y);height:var(--tape);margin-top:calc(var(--tape) / -2);width:calc(var(--len) * var(--cm));clip-path:inset(0 calc(100% - var(--ext,0px)) 0 0);box-shadow:0 14px 30px rgba(0,0,0,.45);background:
+  repeating-linear-gradient(90deg,#0a0a0a 0 2px,transparent 2px calc(var(--cm) * 10)) 0 0/100% 44% no-repeat,
+  repeating-linear-gradient(90deg,#0a0a0a 0 1.5px,transparent 1.5px calc(var(--cm) * 5)) 0 0/100% 30% no-repeat,
+  repeating-linear-gradient(90deg,#0a0a0a 0 1px,transparent 1px var(--cm)) 0 0/100% 17% no-repeat,
+  linear-gradient(#f2eee5,#d9d2c1)}
+.trena__nums span{position:absolute;bottom:14%;font:700 clamp(.68rem,.95vw,.92rem)/1 var(--f-corpo);color:#0a0a0a;transform:translateX(3px);white-space:nowrap}
+.trena__nums span.m{background:#0a0a0a;color:var(--osso);padding:3px 6px;border-radius:3px;bottom:10%}
+.trena.is-h .trena__tip{display:block;position:absolute;left:calc(var(--pad) + var(--case) - 10px);top:var(--y);width:12px;height:calc(var(--tape) + 20px);margin-top:calc((var(--tape) + 20px) / -2);border-radius:2px 5px 5px 2px;background:linear-gradient(90deg,#7e878b,#eef1f2 45%,#8b9498);box-shadow:3px 6px 14px rgba(0,0,0,.5);z-index:1}
+.trena.is-v .trena__track{position:relative}
+.trena.is-v .trena__tape{display:block;position:absolute;left:var(--pad);top:0;bottom:0;width:30px;margin-top:clamp(2.5rem,6vw,4.5rem);border-radius:2px;clip-path:inset(0 0 calc(100% - var(--ext,0px)) 0);background:
+  repeating-linear-gradient(180deg,#0a0a0a 0 2px,transparent 2px 40px) 0 0/46% 100% no-repeat,
+  repeating-linear-gradient(180deg,#0a0a0a 0 1.5px,transparent 1.5px 20px) 0 0/32% 100% no-repeat,
+  repeating-linear-gradient(180deg,#0a0a0a 0 1px,transparent 1px 4px) 0 0/18% 100% no-repeat,
+  linear-gradient(90deg,#f2eee5,#d9d2c1)}
+.trena.is-v .trena__nums{display:none}
+.trena.is-v .trena__steps{padding-left:calc(var(--pad) + 52px);gap:3.4rem}
+.trena.is-v .tstep{border-top:0;padding-top:0;opacity:.22;transition:opacity .5s var(--out),transform .5s var(--out);transform:translateX(10px)}
+.trena.is-v .tstep.on{opacity:1;transform:none}
+.trena.is-v .tstep::before{content:"";position:absolute;left:-22px;top:2.4rem;width:16px;height:2px;background:var(--gelo);opacity:0;transition:opacity .4s}
+.trena.is-v .tstep.on::before{opacity:1}
+.trena.is-h .trena__steps{position:absolute;inset:0;margin:0;padding:0;max-width:none;display:block}
+.trena.is-h .tstep{position:absolute;left:calc(var(--pad) + var(--case) - 4px + var(--at) * var(--cm));top:calc(var(--y) + var(--tape) / 2 + 2.6rem);width:clamp(15rem,26vw,24rem);border-top:0;padding-top:0;opacity:0;transform:translateY(26px);transition:opacity .6s var(--out),transform .9s var(--out)}
+.trena.is-h .tstep.on{opacity:1;transform:none}
+.trena.is-h .tstep::before{content:"";position:absolute;left:0;top:calc(-2.6rem - 2px);width:2px;height:2.6rem;background:var(--gelo)}
+.trena.is-h .tstep::after{content:"";position:absolute;left:-5px;top:-6px;width:12px;height:12px;border-radius:50%;background:var(--gelo)}
+.trena.is-h .tstep__n{position:absolute;left:.1rem;bottom:calc(100% + 2.6rem + var(--tape) + .5rem);margin:0}
+@media(max-height:620px){.trena.is-h .tstep__n{display:none}}
+
+/* ============ Antes e depois ============ */
+.ba{position:relative;margin-top:clamp(2.5rem,6vw,4.5rem);aspect-ratio:4/3;max-height:80svh;width:100%;border-radius:clamp(18px,3vw,32px);overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:ew-resize;--x:50%;background:#000}
+@media(min-width:900px){.ba{aspect-ratio:16/9}}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba__before{clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.ba__line{position:absolute;top:0;bottom:0;left:var(--x);width:3px;margin-left:-1.5px;background:var(--gelo);pointer-events:none}
+.ba__handle{position:absolute;top:50%;left:var(--x);width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:var(--gelo);color:#000;display:grid;place-items:center;border:0;cursor:ew-resize;--focus:#000;box-shadow:0 0 0 6px rgba(0,0,0,.35)}
+.ba__handle svg{width:30px;height:30px}
+.ba__handle:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.ba__tag{position:absolute;top:1rem;padding:.4rem 1rem;border-radius:99px;background:#000;color:#fff;font-weight:700;font-size:.95rem;pointer-events:none}
+.ba__tag--l{left:1rem}.ba__tag--r{right:1rem;background:var(--gelo);color:#000}
+.ba__note{position:absolute;left:1rem;bottom:.8rem;font-size:.75rem;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.9);pointer-events:none}
+
+/* ============ Trabalhos ============ */
+.gal{display:grid;grid-template-columns:repeat(2,1fr);grid-auto-rows:46vw;gap:10px;margin-top:clamp(2.5rem,6vw,4.5rem);grid-template-areas:"a a" "a a" "b b" "c d" "e f" "e g" "x x"}
+.tile{position:relative;margin:0;overflow:hidden;border-radius:clamp(14px,2vw,26px);background:#111;--mx:50%;--my:50%}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--out)}
+.tile:hover img{transform:scale(1.06)}
+.tile::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(circle at var(--mx) var(--my),rgba(255,255,255,.4),transparent 38%);mix-blend-mode:soft-light;opacity:0;transition:opacity .4s}
+.tile:hover::before{opacity:1}
+.tile figcaption{position:absolute;left:0;right:0;bottom:0;z-index:2;display:flex;justify-content:space-between;align-items:flex-end;gap:.5rem;padding:2.2rem .9rem .8rem;background:linear-gradient(transparent,rgba(0,0,0,.72));font-weight:600;font-size:.95rem}
+.tile--a{grid-area:a}.tile--b{grid-area:b}.tile--c{grid-area:c}.tile--d{grid-area:d}.tile--e{grid-area:e}.tile--f{grid-area:f}.tile--g{grid-area:g}
+.gal__cta{grid-area:x;display:flex;align-items:center;justify-content:center;gap:1rem;flex-wrap:wrap;border:1.5px solid rgba(255,255,255,.3);border-radius:clamp(14px,2vw,26px);padding:1rem;text-align:center}
+.gal__cta p{margin:0;font-family:var(--f-display);font-variation-settings:"wdth" 75;font-weight:800;font-size:clamp(1.4rem,3vw,2.4rem);line-height:1}
+@media(min-width:900px){
+ .gal{grid-template-columns:repeat(12,1fr);grid-auto-rows:clamp(60px,6.4vw,104px);gap:14px;grid-template-areas:
+ "a a a a a b b b b b b b" "a a a a a b b b b b b b" "a a a a a b b b b b b b" "a a a a a b b b b b b b"
+ "a a a a a c c c d d d d" "a a a a a c c c d d d d" "a a a a a c c c d d d d"
+ "e e e f f f f f f g g g" "e e e f f f f f f g g g" "e e e f f f f f f g g g" "e e e x x x x x x g g g"}
+}
+
+/* ============ Avaliações ============ */
+.rev__top{display:flex;flex-direction:column;gap:1.5rem;margin-top:1rem}
+.rev__score{font-family:var(--f-display);font-variation-settings:"wdth" 75;font-weight:800;font-size:clamp(9.5rem,52vw,46rem);line-height:.78;letter-spacing:-.06em;margin:0;display:inline-block;padding:0 .1em .14em 0;background:linear-gradient(112deg,#000 0 40%,#35566b 49%,#000 58% 100%) 120% 0/250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+.sheen-on{animation:sheen 1.8s .2s cubic-bezier(.16,1,.3,1) 1 both}
+@keyframes sheen{0%{background-position:120% 0}100%{background-position:-20% 0}}
+.rev__meta{display:flex;flex-direction:column;gap:1rem;align-items:flex-start}
+.stars{display:flex;gap:.25rem}.stars svg{width:clamp(28px,4vw,46px);height:auto;fill:#000}
+.rev__count{margin:0;font-family:var(--f-display);font-variation-settings:"wdth" 75;font-weight:800;font-size:clamp(1.8rem,4vw,3.4rem);line-height:1}
+@media(min-width:900px){.rev__top{flex-direction:row;align-items:flex-end;justify-content:space-between}}
+.quotes{display:grid;gap:clamp(1.5rem,3vw,2.5rem);margin-top:clamp(3rem,7vw,6rem)}
+.quote{margin:0;border-top:2px solid #000;padding-top:1.2rem}
+.quote p{margin:0 0 1rem;font-family:var(--f-display);font-variation-settings:"wdth" 80;font-weight:600;font-size:clamp(1.4rem,2.2vw,2rem);line-height:1.12;letter-spacing:-.01em;text-wrap:balance}
+.quote footer{font-size:.95rem;color:var(--muda-claro)}
+.quote footer b{color:#000}
+@media(min-width:900px){.quotes{grid-template-columns:1.25fr 1fr 1fr;align-items:start}.quote:nth-child(2){margin-top:4rem}.quote:nth-child(3){margin-top:8rem}.quote:first-child p{font-size:clamp(1.8rem,3vw,2.8rem)}}
+
+/* ============ Orçamento ============ */
+.q{display:grid;gap:clamp(2rem,5vw,5rem)}
+@media(min-width:1000px){.q{grid-template-columns:.85fr 1.15fr;align-items:start}}
+.q__side .display{font-size:clamp(3rem,8.4vw,7rem)}
+@media(min-width:1000px){.q__side{position:sticky;top:calc(var(--hdr) + 2rem)}}
+.q__list{list-style:none;padding:0;margin:2rem 0 0;display:grid;gap:.7rem;color:var(--muda-escuro)}
+.q__list li{display:flex;gap:.8rem}
+.q__list li::before{content:"";flex:none;width:.7rem;height:.7rem;margin-top:.6em;background:var(--gelo);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+.field{display:block;margin:0 0 1.6rem;border:0;padding:0}
+.field>span,.field legend{display:block;font-weight:600;font-size:.95rem;margin-bottom:.35rem;padding:0}
+.field input[type=text],.field input:not([type]){width:100%;min-height:56px;background:transparent;border:0;border-bottom:1.5px solid rgba(255,255,255,.4);border-radius:0;padding:.4rem 0;font-size:max(16px,1.35rem);transition:border-color .25s}
+.field input:focus{outline:0;border-color:var(--gelo)}
+.field input:focus-visible{outline:0}
+.field .err{display:none;color:#FF8A80;font-size:.92rem;margin-top:.4rem;font-weight:500}
+.field.bad .err{display:block}.field.bad input[type=text]{border-color:#FF8A80}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.5rem}
+.chips label{position:relative}
+.chips input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.chips span{display:inline-flex;align-items:center;min-height:48px;padding:0 1.2rem;border-radius:999px;border:1.5px solid rgba(255,255,255,.4);font-weight:600;transition:background .2s,color .2s,border-color .2s}
+.chips input:checked+span{background:var(--gelo);color:#000;border-color:var(--gelo)}
+.chips input:focus-visible+span{outline:3px solid var(--gelo);outline-offset:3px}
+.chips input:hover+span{border-color:var(--gelo)}
+.pane{border:1.5px solid rgba(255,255,255,.3);border-radius:22px;padding:1rem 1rem 1.1rem;margin:0 0 1.6rem}
+.pane legend{padding:0 .5rem;font-weight:600;font-size:.95rem}
+.pane__stage{position:relative;aspect-ratio:5/4;max-height:340px;margin:0 auto 0 2.4rem;background:
+  linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px) 0 0/100% 10%,linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px) 0 0/10% 100%;border-left:2px solid rgba(255,255,255,.55);border-bottom:2px solid rgba(255,255,255,.55);touch-action:none}
+.pane__glass{position:absolute;left:0;bottom:0;width:40%;height:79%;background:linear-gradient(135deg,rgba(143,211,244,.5),rgba(143,211,244,.14));border:2px solid var(--gelo);overflow:visible}
+.pane__glass::before{content:"";position:absolute;inset:0;background:linear-gradient(112deg,transparent 30%,rgba(255,255,255,.35) 38%,transparent 46%)}
+.pane__dim{position:absolute;font-family:var(--f-mao);font-size:clamp(.95rem,1.6vw,1.2rem);line-height:1;white-space:nowrap;pointer-events:none}
+.pane__dim--w{color:#0b2236}.pane__dim--h{color:#fff}
+.pane__dim--w{left:50%;top:18%;transform:translateX(-50%) rotate(-3deg)}
+.pane__dim--h{right:100%;margin-right:.6rem;top:50%;transform:translateY(-50%) rotate(-90deg);transform-origin:100% 50%}
+.pane__grip{position:absolute;right:-22px;top:-22px;width:44px;height:44px;border-radius:50%;border:0;background:var(--gelo);cursor:nwse-resize;display:grid;place-items:center;color:#000;touch-action:none}
+.pane__grip svg{width:20px;height:20px}
+.pane__human{position:absolute;right:3%;bottom:0;height:70.8%;width:auto;opacity:.3;pointer-events:none}
+.pane__row{display:flex;flex-wrap:wrap;gap:1rem 1.4rem;align-items:flex-end;margin-top:1rem}
+.pane__row label{flex:1 1 7rem;font-weight:600;font-size:.9rem}
+.pane__row input[type=text]{width:100%;min-height:48px;background:transparent;border:1.5px solid rgba(255,255,255,.4);border-radius:12px;padding:0 .8rem;font-size:max(16px,1.1rem);margin-top:.2rem}
+.pane__row input[type=text]:focus{outline:3px solid var(--gelo);outline-offset:2px}
+.pane__row .chk{flex:1 1 100%;display:flex;gap:.7rem;align-items:center;font-weight:500;min-height:44px}
+.pane__row .chk input{width:22px;height:22px;accent-color:var(--gelo)}
+.pane.off .pane__glass,.pane.off .pane__human{opacity:.2}
+.bubble{background:#0b3d20;border-radius:18px 18px 18px 4px;padding:.9rem 1.1rem;margin:0 0 1.2rem;font-size:.98rem;white-space:pre-line;color:#E8FFEF;max-width:46ch}
+.bubble small{display:block;opacity:.7;margin-bottom:.3rem;font-size:.78rem}
+.q__fine{margin:1rem 0 0;font-size:.88rem;color:var(--muda-escuro)}
+
+/* ============ Área atendida ============ */
+.area{display:grid;gap:2rem;margin-top:clamp(2.5rem,6vw,4.5rem)}
+@media(min-width:1000px){.area{grid-template-columns:1.25fr .75fr;align-items:start}}
+.map{background:#000;border-radius:28px;padding:clamp(.5rem,1.6vw,1.2rem);color:#fff;--focus:var(--gelo)}
+.map svg{width:100%;height:auto;overflow:hidden;border-radius:20px}
+.map text{font-family:var(--f-corpo);fill:#fff;font-weight:600;paint-order:stroke;stroke:#000;stroke-width:5px;stroke-linejoin:round}
+.pin{cursor:pointer}
+.pin circle.c{fill:#000;stroke:#fff;stroke-width:3;transition:fill .25s,r .25s}
+.pin.on circle.c,.pin:hover circle.c,.pin:focus-visible circle.c{fill:var(--gelo);r:11}
+.pin.minor text{font-size:20px}.pin.major text{font-size:25px}
+.pin:focus-visible{outline:0}
+.pin:focus-visible circle.c{stroke:var(--gelo);stroke-width:5}
+@media(max-width:639px){.pin.minor text,.map .legend{display:none}.pin.minor.on text{display:block}}
+.hq circle{fill:var(--gelo)}
+.hq .ring{fill:none;stroke:var(--gelo);stroke-width:2;animation:hq 2.6s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes hq{0%{transform:scale(.4);opacity:1}100%{transform:scale(2.6);opacity:0}}
+.bairros{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.55rem}
+.bairros button{min-height:44px;padding:0 1.05rem;border-radius:999px;border:1.5px solid #000;background:transparent;font-weight:600;cursor:pointer;transition:background .2s,color .2s}
+.bairros button:hover,.bairros button.on{background:#000;color:var(--osso)}
+.area__status{min-height:3.2rem;margin:1.4rem 0 0;font-weight:600}
+.area__status a.btn{display:inline-flex;margin-top:.7rem}
+.area__fine{font-size:.88rem;color:var(--muda-claro);margin:1.2rem 0 0;max-width:46ch}
+
+/* ============ Rodapé ============ */
+.foot{padding-block:clamp(4rem,9vw,8rem) clamp(7rem,10vw,9rem);overflow:hidden}
+.foot__cols{display:grid;gap:2.2rem;grid-template-columns:1fr}
+@media(min-width:760px){.foot__cols{grid-template-columns:repeat(3,1fr)}}
+.foot h3{margin:0 0 .8rem;font-size:1rem;font-weight:600;color:var(--muda-escuro)}
+.foot p,.foot address{margin:0;font-style:normal}
+.foot a{text-underline-offset:4px}
+.foot__big{font-family:var(--f-display);font-variation-settings:"wdth" 75;font-weight:800;font-size:clamp(7rem,33vw,30rem);line-height:.78;letter-spacing:-.05em;margin:clamp(3rem,7vw,6rem) 0 0;white-space:nowrap;padding:0 .1em .12em 0;background:linear-gradient(112deg,#121212 0 42%,#2a4452 50%,#121212 58% 100%) 120% 0/250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+.foot__legal{margin-top:2rem;font-size:.85rem;color:var(--muda-escuro);max-width:70ch}
+.social{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.3rem}
+.social a{display:inline-flex;align-items:center;min-height:44px;padding:0 1.1rem;border:1.5px solid rgba(255,255,255,.4);border-radius:999px;text-decoration:none;font-weight:600;transition:background .2s,color .2s}
+.social a:hover{background:var(--gelo);color:#000;border-color:var(--gelo)}
+
+/* ============ Botão flutuante ============ */
+.fab{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:60;opacity:0;transform:translateY(140%) scale(.8);transition:opacity .5s,transform .7s var(--out);pointer-events:none}
+.fab.on{opacity:1;transform:none;pointer-events:auto}
+.fab.on.away{opacity:0;transform:translateY(140%) scale(.8);pointer-events:none}
+.fab .btn{box-shadow:0 0 0 3px #000,0 10px 28px rgba(0,0,0,.35);width:56px;padding:0;justify-content:center;gap:0}.fab .btn svg{width:26px;height:26px}.fab__t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.fab .btn::before{content:"";position:absolute;inset:-1px;border-radius:inherit;border:2px solid var(--wa);opacity:0}
+.fab.on .btn::before{animation:ping 1.4s .5s 2}
+
+
+/* ============ Mostruário de vidros ============ */
+.mostra{display:grid;gap:clamp(1.5rem,4vw,3rem);margin-top:clamp(2.5rem,6vw,4.5rem)}
+@media(min-width:1000px){.mostra{grid-template-columns:1.45fr 1fr;align-items:start}}
+.mostra__view{position:relative;aspect-ratio:4/3;border-radius:clamp(18px,3vw,32px);overflow:hidden;background:#111}
+@media(min-width:1000px){.mostra__view{aspect-ratio:16/11}.mostra__l{position:sticky;top:calc(var(--hdr) + 24px)}}
+.mostra__view>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.leaf{position:absolute;top:0;bottom:0;left:0;width:58%;border:clamp(8px,1vw,12px) solid #0a0a0a;border-radius:4px;cursor:grab;touch-action:pan-y;--focus:var(--gelo)}
+.leaf:active{cursor:grabbing}
+.leaf:focus-visible{outline:3px solid var(--gelo);outline-offset:3px}
+.leaf__t{position:absolute;inset:0;opacity:0;transition:opacity .3s cubic-bezier(.16,1,.3,1)}
+.leaf__t.on{opacity:1}
+.leaf__t[data-t=incolor]{background:linear-gradient(135deg,rgba(190,234,255,.2),rgba(190,234,255,.06))}
+.leaf__t[data-t=fume]{background:rgba(22,22,26,.46);-webkit-backdrop-filter:brightness(.6) saturate(.7);backdrop-filter:brightness(.6) saturate(.7)}
+.leaf__t[data-t=verde]{background:rgba(52,140,100,.34);-webkit-backdrop-filter:brightness(.86) saturate(.85);backdrop-filter:brightness(.86) saturate(.85)}
+.leaf__t[data-t=bronze]{background:rgba(135,88,40,.4);-webkit-backdrop-filter:brightness(.78) sepia(.3);backdrop-filter:brightness(.78) sepia(.3)}
+.leaf__t[data-t=refletivo]{background:linear-gradient(165deg,rgba(226,236,242,.93),rgba(128,156,176,.9) 48%,rgba(196,212,222,.93))}
+.leaf__t[data-t=refletivo]::after{content:"";position:absolute;left:0;right:0;bottom:22%;height:30%;background:linear-gradient(to top,rgba(40,60,75,.55),transparent);clip-path:polygon(0 60%,8% 30%,14% 45%,22% 10%,30% 40%,38% 25%,46% 50%,55% 15%,64% 35%,72% 5%,82% 40%,90% 20%,100% 45%,100% 100%,0 100%)}
+.leaf__t[data-t=jateado]{background:rgba(255,255,255,.4);-webkit-backdrop-filter:blur(14px) brightness(1.08);backdrop-filter:blur(14px) brightness(1.08)}
+.leaf__shine{position:absolute;inset:0;pointer-events:none;background:linear-gradient(112deg,transparent 28%,rgba(255,255,255,.24) 36%,transparent 44%,transparent 58%,rgba(255,255,255,.12) 62%,transparent 66%)}
+.leaf__mark{position:absolute;left:1rem;bottom:.8rem;font-family:var(--f-mao);font-size:clamp(1.05rem,2vw,1.55rem);line-height:1;color:#fff;transform:rotate(-4deg);text-shadow:0 1px 2px rgba(0,0,0,.35);pointer-events:none;transition:color .2s}
+.leaf.ink-dark .leaf__mark{color:#151515;text-shadow:none}
+.leaf__grip{position:absolute;right:clamp(10px,1.4vw,18px);top:50%;width:9px;height:clamp(70px,22%,130px);transform:translateY(-50%);border-radius:6px;background:#0a0a0a;box-shadow:0 0 0 1px rgba(255,255,255,.25)}
+.mostra__hint{position:absolute;right:1rem;top:.9rem;font-size:.85rem;font-weight:600;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.8);pointer-events:none}
+.mostra__note{margin:.7rem 0 0;font-size:.85rem;color:var(--muda-escuro)}
+.types{border:0;margin:0;padding:0;border-top:1.5px solid rgba(255,255,255,.25)}
+.types label{display:grid;grid-template-columns:28px 1fr;gap:1rem;align-items:start;padding:1rem .25rem;border-bottom:1.5px solid rgba(255,255,255,.25);cursor:pointer;position:relative}
+.types input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.types .sw{width:28px;height:28px;border-radius:50%;border:1.5px solid rgba(255,255,255,.5);margin-top:.2rem}
+.types b{display:block;font-family:var(--f-display);font-variation-settings:"wdth" 75;font-weight:800;font-size:clamp(1.7rem,3vw,2.4rem);line-height:1;color:rgba(255,255,255,.5);transition:color .2s}
+.types small{display:none;margin-top:.5rem;font-size:1rem;color:var(--muda-escuro);max-width:40ch}
+.types input:checked~span b,.types label:hover b{color:#fff}
+.types input:checked~span small{display:block}
+.types input:checked~.sw{box-shadow:0 0 0 3px #000,0 0 0 5px var(--gelo)}
+.types input:focus-visible~span b{outline:3px solid var(--gelo);outline-offset:4px;border-radius:4px}
+.sw--incolor{background:linear-gradient(135deg,#d9f1fb,#9fc9d8)}.sw--fume{background:#3a3b3f}.sw--verde{background:#5f9c80}.sw--bronze{background:#8a6238}.sw--refletivo{background:linear-gradient(160deg,#e6eef3,#7f98aa)}.sw--jateado{background:#e9eeef}
+.mostra__safe{margin-top:1.6rem;display:grid;gap:.9rem}
+.mostra__safe p{margin:0;color:var(--muda-escuro);max-width:46ch}
+.mostra__safe b{display:block;color:#fff;font-weight:700}
+.mostra__safe .fine{font-size:.88rem}
+.mostra__cta{margin-top:1.6rem}
+
+.mostra__gl{position:absolute;inset:0;display:none;touch-action:pan-y;cursor:grab}
+.mostra__gl.grab{cursor:grabbing}
+.mostra__gl canvas{width:100%!important;height:100%!important;display:block}
+.mostra__view.is-3d .mostra__gl{display:block}
+.mostra__view.is-3d>img,.mostra__view.is-3d .leaf{display:none}
+.mostra__mark{display:none;position:absolute;left:1.1rem;bottom:1rem;font-family:var(--f-mao);font-size:clamp(1.1rem,2vw,1.6rem);line-height:1;color:#fff;transform:rotate(-4deg);pointer-events:none;text-shadow:0 1px 3px rgba(0,0,0,.5)}
+.mostra__view.is-3d .mostra__mark{display:block}
+
+/* ============ Película azul de proteção ============ */
+.film{display:none;position:absolute;inset:0;z-index:3;pointer-events:none;--p:0;filter:drop-shadow(-8px 8px 10px rgba(0,0,0,.4))}
+.anim .film{display:block}
+.film__in,.film__flap{position:absolute;inset:0}
+.film__in{clip-path:polygon(calc(var(--p) * 200%) 0,100% 0,100% 100%,0 100%,0 calc(var(--p) * 200%));
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='120'%3E%3Ctext x='10' y='70' transform='rotate(-18 130 60)' font-family='Arial' font-weight='700' font-size='20' fill='white' fill-opacity='.2'%3EA.M.A vidros%3C/text%3E%3C/svg%3E"),linear-gradient(120deg,rgba(38,108,190,.93),rgba(78,148,220,.88) 50%,rgba(38,108,190,.93))}
+.film__flap{clip-path:polygon(calc(var(--p) * 200%) 0,calc(var(--p) * 200%) calc(var(--p) * 200%),0 calc(var(--p) * 200%));background:linear-gradient(135deg,rgba(150,190,228,.85),rgba(236,244,250,.96) 70%)}
+
+/* ============ Hero: anel do pano ============ */
+.hero__ring{position:absolute;left:0;top:0;border-radius:50%;border:1.5px solid rgba(255,255,255,.75);pointer-events:none;opacity:0;transition:opacity .2s;z-index:3}
+@media(hover:hover) and (pointer:fine){.hero.fog-on.is-3d .hero__stage{cursor:none}.hero.fog-on.ring-on .hero__ring{opacity:1}}
+
+/* ============ Marcações de caneta e fita ============ */
+.mao{font-family:var(--f-mao);font-weight:400;letter-spacing:0}
+.tape{position:absolute;left:50%;top:50%;width:62%;height:18px;margin:-9px 0 0 -31%;background:rgba(232,214,170,.88);clip-path:polygon(1% 10%,4% 0,97% 4%,100% 20%,98% 90%,95% 100%,3% 96%,0 80%);pointer-events:none}
+.tape--a{transform:rotate(38deg)}.tape--b{transform:rotate(-38deg)}
+
+/* ============ Imagens de exemplo (render 3D) ============ */
+.ph{position:relative}
+img[data-img]{background:#161819;transition:opacity .9s var(--out)}
+img[data-img]:not(.ok){opacity:.001}
+.tile.ph::after{content:"Render 3D de exemplo";position:absolute;right:.8rem;top:.7rem;z-index:2;font-size:.7rem;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.8);pointer-events:none}
+.real::after{display:none!important}
+
+/* ============ Movimento reduzido ============ */
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .hero__swipe,.fog-hint{display:none}
+  .rev__score{animation:none;background-position:0 0;-webkit-text-fill-color:#000;color:#000;background:none}
+}
+</style>
+</head>
+<body id="inicio">
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-lr" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-resize" viewBox="0 0 24 24"><path d="M14 5h5v5M10 19H5v-5M19 5l-6 6M5 19l6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.4l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.6 5.9 21l1.4-6.8L2.2 9.5l6.9-.8z"/></symbol>
+</svg>
+
+<header class="hdr" id="hdr">
+  <a class="logo" href="#inicio" aria-label="A.M.A Vidros, voltar ao início">
+    <span class="logo__plate"><b>A.M.A</b><i>vidros</i></span>
+  </a>
+  <nav class="nav" aria-label="Principal">
+    <a href="#servicos">Serviços</a><a href="#vidros">Tipos de vidro</a><a href="#como">Como funciona</a><a href="#trabalhos">Trabalhos</a><a href="#avaliacoes">Avaliações</a><a href="#orcamento">Orçamento</a>
+  </nav>
+  <a class="btn btn--wa btn--sm" data-wa href="https://wa.me/5511947980013?text=Oi%2C%20A.M.A%20Vidros!%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+    <svg aria-hidden="true"><use href="#i-wa"/></svg><span>WhatsApp</span>
+  </a>
+</header>
+
+<main id="conteudo" tabindex="-1">
+
+<!-- ============ 1. ABERTURA ============ -->
+<section class="hero fog-on" id="topo" aria-label="Abertura">
+  <div class="hero__stage">
+    <div class="hero__fallback" aria-hidden="true"></div>
+    <div class="hero__gl" id="heroGL" aria-hidden="true"></div>
+    <div class="hero__ring" id="ring" aria-hidden="true"></div>
+    <div class="hero__scrim"></div>
+  </div>
+  <div class="hero__ui">
+    <div class="hero__top">
+      <span class="open" data-open><i class="dot"></i><span><b data-open-txt>Aberto agora</b> <small data-open-sub></small></span></span>
+      <div class="fog-hint" id="fogHint" aria-hidden="true">
+        <div class="fog-hint__row"><span id="fogLabel">Passe o dedo para desembaçar</span><b id="fogPct">0%</b></div>
+        <div class="fog-hint__bar"><i id="fogBar"></i></div>
+        <button type="button" id="fogSkip" tabindex="-1">Desembaçar de uma vez</button>
+      </div>
+    </div>
+    <div class="hero__swipe" aria-hidden="true"></div>
+    <div class="hero__bottom">
+      <div>
+        <p class="hero__kicker">Vidraçaria em Itaquera, Zona Leste de São Paulo.</p>
+        <h1 class="display hero__title" data-split>Vidro limpo, serviço nota 5,0.</h1>
+      </div>
+      <div class="hero__cta">
+        <a class="btn btn--wa" data-wa href="https://wa.me/5511947980013?text=Oi%2C%20A.M.A%20Vidros!%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Pedir orçamento no WhatsApp</a>
+        <a class="btn btn--ghost" href="#servicos"><svg aria-hidden="true"><use href="#i-down"/></svg>Ver serviços</a>
+      </div>
+    </div>
+  </div>
+  <p class="sr-only" role="status" id="fogStatus"></p>
+</section>
+
+<!-- ============ 3. SERVIÇOS ============ -->
+<section class="sec sec--osso" id="servicos" aria-labelledby="t-serv">
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 class="display h2" id="t-serv" data-split>Vidro pra cada canto da casa.</h2>
+      <p class="lead">Toque no que você precisa. A conversa abre no WhatsApp com o serviço já escrito.</p>
+    </div>
+    <ul class="svcs" id="svcs">
+      <li><a class="svc" href="#" data-svc="Box para banheiro" data-wa-svc>
+        <span class="svc__name">Box para banheiro</span>
+        <span class="svc__desc">Vidro temperado de 8 mm, medido no seu banheiro. Frontal, de canto ou sob medida.</span>
+        <span class="svc__price"><small>referência de mercado em SP</small>R$ 700 a 1.860</span>
+        <span class="svc__go" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span>
+        <img class="svc__thumb" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="g-box" alt="" width="92" height="92" loading="lazy">
+      </a></li>
+      <li><a class="svc" href="#" data-svc="Espelhos" data-wa-svc>
+        <span class="svc__name">Espelhos</span>
+        <span class="svc__desc">Para banheiro, sala, quarto e academia. Lapidado ou com bisotê, no tamanho da parede.</span>
+        <span class="svc__price"><small>referência de mercado em SP</small>R$ 350 a 900 /m²</span>
+        <span class="svc__go" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span>
+        <img class="svc__thumb" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="g-espelho" alt="" width="92" height="92" loading="lazy">
+      </a></li>
+      <li><a class="svc" href="#" data-svc="Janelas" data-wa-svc>
+        <span class="svc__name">Janelas</span>
+        <span class="svc__desc">Vidro liso, temperado ou laminado. Fecha bem e segura barulho e chuva.</span>
+        <span class="svc__price"><small>referência de mercado em SP</small>R$ 200 a 450 /m²</span>
+        <span class="svc__go" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span>
+        <img class="svc__thumb" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="g-janela" alt="" width="92" height="92" loading="lazy">
+      </a></li>
+      <li><a class="svc" href="#" data-svc="Portas de vidro" data-wa-svc>
+        <span class="svc__name">Portas de vidro</span>
+        <span class="svc__desc">De abrir, de correr ou pivotante. Entrada, sala, escritório e divisória.</span>
+        <span class="svc__price"><small>referência de mercado em SP</small>R$ 200 a 450 /m²</span>
+        <span class="svc__go" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span>
+        <img class="svc__thumb" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="g-porta" alt="" width="92" height="92" loading="lazy">
+      </a></li>
+      <li><a class="svc" href="#" data-svc="Sacadas e fechamentos" data-wa-svc>
+        <span class="svc__name">Sacadas e fechamentos</span>
+        <span class="svc__desc">Fechamento de sacada e de vão, guarda-corpo e corrimão. Segurança sem tapar a vista.</span>
+        <span class="svc__price"><small>referência de mercado em SP</small>R$ 450 a 750 /m²</span>
+        <span class="svc__go" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span>
+        <img class="svc__thumb" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="g-sacada" alt="" width="92" height="92" loading="lazy">
+      </a></li>
+      <li><a class="svc" href="#" data-svc="Tampos de vidro" data-wa-svc>
+        <span class="svc__name">Tampos de vidro</span>
+        <span class="svc__desc">Mesa, bancada, aparador e abrigo de pia. Cantos polidos e espessura certa pro peso.</span>
+        <span class="svc__price"><small>preço</small>sob medida</span>
+        <span class="svc__go" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span>
+        <img class="svc__thumb" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="g-tampo" alt="" width="92" height="92" loading="lazy">
+      </a></li>
+    </ul>
+    <p class="svcs__foot">Os valores acima são médias de mercado em São Paulo, com instalação. Não são a tabela da A.M.A. O preço de verdade sai no orçamento, depois da medição.</p>
+  </div>
+</section>
+<div class="follow" id="follow" aria-hidden="true"></div>
+
+<!-- ============ 3b. TIPOS DE VIDRO ============ -->
+<section class="sec sec--preto" id="vidros" aria-labelledby="t-vid">
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 class="display h2" id="t-vid" data-split>Escolha o vidro antes de chamar.</h2>
+      <p class="lead">Cor e acabamento mudam a luz, a privacidade e o preço. Gire a amostra e veja a cidade através de cada vidro.</p>
+    </div>
+    <div class="mostra">
+      <div class="mostra__l">
+      <div class="mostra__view" id="mView">
+        <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="g-vista" alt="" width="1600" height="1000" loading="lazy">
+        <div class="leaf" id="leaf" tabindex="0" role="slider" aria-label="Folha de vidro de correr. Use as setas para deslizar." aria-valuemin="0" aria-valuemax="100" aria-valuenow="35">
+          <i class="leaf__t on" data-t="incolor"></i><i class="leaf__t" data-t="fume"></i><i class="leaf__t" data-t="verde"></i><i class="leaf__t" data-t="bronze"></i><i class="leaf__t" data-t="refletivo"></i><i class="leaf__t" data-t="jateado"></i>
+          <span class="leaf__shine"></span>
+          <span class="leaf__mark" id="leafMark">incolor 8 mm</span>
+          <span class="leaf__grip"></span>
+        </div>
+        <div class="mostra__gl" id="mGL" aria-hidden="true"></div>
+        <span class="mostra__mark" id="vtMark" aria-hidden="true">incolor 8 mm</span>
+        <p class="mostra__hint" id="mHint" aria-hidden="true">Arraste a folha</p>
+      </div>
+      <p class="mostra__note">Amostra em 3D. A cor real muda com a luz do lugar.</p>
+      </div>
+      <div class="mostra__side">
+        <fieldset class="types" id="types"><legend class="sr-only">Tipo de vidro</legend>
+          <label><input type="radio" name="vt" value="incolor" data-mark="incolor 8 mm" checked><i class="sw sw--incolor"></i><span><b>Incolor</b><small>Transparente, deixa passar toda a luz. É o mais usado em box, porta e janela.</small></span></label>
+          <label><input type="radio" name="vt" value="fume" data-mark="fumê 8 mm"><i class="sw sw--fume"></i><span><b>Fumê</b><small>Cinza. Corta a claridade e dá mais privacidade durante o dia.</small></span></label>
+          <label><input type="radio" name="vt" value="verde" data-mark="verde 8 mm"><i class="sw sw--verde"></i><span><b>Verde</b><small>Tom esverdeado que suaviza a luz forte. Clássico em janela e fachada.</small></span></label>
+          <label><input type="radio" name="vt" value="bronze" data-mark="bronze 8 mm"><i class="sw sw--bronze"></i><span><b>Bronze</b><small>Tom quente. Segura a claridade e combina com madeira e tons de terra.</small></span></label>
+          <label><input type="radio" name="vt" value="refletivo" data-mark="refletivo"><i class="sw sw--refletivo"></i><span><b>Refletivo</b><small>Espelhado do lado de fora. De dia, quem está na rua vê o reflexo, não o seu ambiente.</small></span></label>
+          <label><input type="radio" name="vt" value="jateado" data-mark="jateado"><i class="sw sw--jateado"></i><span><b>Jateado</b><small>Fosco. Passa luz, mas não dá para ver através. Bom para banheiro e divisória.</small></span></label>
+        </fieldset>
+        <div class="mostra__safe">
+          <p><b>Temperado</b>Se quebrar, vira pedacinhos sem ponta. Box, porta e janela.</p>
+          <p><b>Laminado</b>Se quebrar, os pedaços ficam presos na película. Sacada e guarda-corpo.</p>
+          <p class="fine">Cor e acabamento não mudam a segurança: o vidro continua temperado ou laminado. Vidro colorido, refletivo ou laminado costuma custar de 20% a 50% a mais que o incolor (referência de mercado em SP).</p>
+        </div>
+        <a class="btn btn--wa mostra__cta" id="vtCta" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span id="vtCtaTxt">Pedir orçamento com vidro incolor</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. COMO FUNCIONA ============ -->
+<section class="sec sec--preto como" id="como" aria-labelledby="t-como">
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 class="display h2" id="t-como" data-split>Do primeiro oi ao vidro instalado.</h2>
+      <p class="lead">Quatro passos. A gente mede antes de cortar.</p>
+    </div>
+  </div>
+  <div class="trena" id="trena">
+    <p class="trena__label" aria-hidden="true"><span>Como funciona</span><span>passo <b id="trenaCount">0</b> de 4</span></p>
+    <div class="trena__track" id="trenaTrack">
+      <div class="trena__case" aria-hidden="true"><span>A.M.A</span></div>
+      <div class="trena__tape" id="trenaTape" aria-hidden="true"><div class="trena__nums" id="trenaNums"></div></div>
+      <i class="trena__tip" id="trenaTip" aria-hidden="true"></i>
+      <ol class="trena__steps">
+        <li class="tstep" style="--at:12"><span class="tstep__n" aria-hidden="true">1</span><span class="tstep__at">Passo 1</span><h3>Chama no WhatsApp</h3><p>Diga o que precisa e mande uma foto do lugar. Se tiver a medida, melhor. Se não tiver, tudo bem.</p></li>
+        <li class="tstep" style="--at:88"><span class="tstep__n" aria-hidden="true">2</span><span class="tstep__at">Passo 2</span><h3>Medição no local</h3><p>A equipe vai até você, em Itaquera e na Zona Leste. Mede o vão, vê parede e piso e tira as dúvidas.</p></li>
+        <li class="tstep" style="--at:164"><span class="tstep__n" aria-hidden="true">3</span><span class="tstep__at">Passo 3</span><h3>Orçamento</h3><p>Valor, tipo de vidro e prazo, tudo combinado antes de começar. Sem compromisso.</p></li>
+        <li class="tstep" style="--at:240"><span class="tstep__n" aria-hidden="true">4</span><span class="tstep__at">Passo 4</span><h3>Instalação</h3><p>O vidro é instalado e vedado na data combinada. Você confere e fica com tudo limpo.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. ANTES E DEPOIS ============ -->
+<section class="sec sec--osso" id="antes-depois" aria-labelledby="t-ba">
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 class="display h2" id="t-ba" data-split>Cortina molhada ou box de vidro?</h2>
+      <p class="lead">Arraste para o lado e compare. Só o vidro muda a cara do banheiro (e o chão seco agradece).</p>
+    </div>
+    <div class="ba" id="ba" style="--x:50%">
+      <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="depois" alt="Banheiro com box de vidro instalado" width="1600" height="1000" loading="lazy">
+      <img class="ba__before" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="antes" alt="Banheiro com cortina de plástico, antes do box" width="1600" height="1000" loading="lazy">
+      <span class="ba__tag ba__tag--l">Antes</span><span class="ba__tag ba__tag--r">Depois</span>
+      <span class="ba__line"></span>
+      <button class="ba__handle" id="baHandle" type="button" role="slider" aria-label="Comparar antes e depois" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><svg aria-hidden="true"><use href="#i-lr"/></svg></button>
+      <span class="ba__note">Render 3D de exemplo. Trocar pelas fotos reais.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6. TRABALHOS ============ -->
+<section class="sec sec--preto" id="trabalhos" aria-labelledby="t-trab">
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 class="display h2" id="t-trab" data-split>Vidro instalado, vida seguindo.</h2>
+    </div>
+    <div class="gal" id="gal">
+      <figure class="tile tile--a ph"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="g-boxclaro" alt="Box de banheiro de vidro" width="1600" height="1000" loading="lazy"><figcaption>Box para banheiro</figcaption></figure>
+      <figure class="tile tile--b ph"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="g-sacada2" alt="Sacada fechada com vidro" width="1600" height="1000" loading="lazy"><figcaption>Fechamento de sacada</figcaption></figure>
+      <figure class="tile tile--c ph"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="g-espelho" alt="Espelho em arco" width="1600" height="1000" loading="lazy"><figcaption>Espelho</figcaption></figure>
+      <figure class="tile tile--d ph"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="g-tampo" alt="Tampo de vidro sobre estrutura preta" width="1600" height="1000" loading="lazy"><figcaption>Tampo de vidro</figcaption></figure>
+      <figure class="tile tile--e ph"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="g-porta" alt="Porta de vidro pivotante" width="1600" height="1000" loading="lazy"><figcaption>Porta de vidro</figcaption></figure>
+      <figure class="tile tile--f ph"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="g-janela" alt="Janela de vidro com vista da cidade" width="1600" height="1000" loading="lazy"><figcaption>Janela</figcaption></figure>
+      <figure class="tile tile--g ph"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="g-espelho2" alt="Espelho redondo" width="1600" height="1000" loading="lazy"><figcaption>Espelho redondo</figcaption></figure>
+      <div class="gal__cta"><p>Mais obras no Instagram.</p><a class="btn btn--ghost btn--sm" href="https://www.instagram.com/amavidrosoficial/" target="_blank" rel="noopener">@amavidrosoficial</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7. AVALIAÇÕES ============ -->
+<section class="sec sec--osso" id="avaliacoes" aria-labelledby="t-rev">
+  <div class="wrap">
+    <h2 class="rev__h" id="t-rev">Avaliações no Google</h2>
+    <div class="rev__top">
+      <p class="rev__score" id="score" data-sheen aria-label="Nota 5,0">5,0</p>
+      <div class="rev__meta">
+        <div class="stars" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg></div>
+        <p class="rev__count"><span id="count">290</span> avaliações<br>no Google</p>
+        <a class="btn btn--dark" data-maps href="https://www.google.com/maps/search/?api=1&query=A.M.A+Vidros+R.+S%C3%A3o+Teodoro+1070+Itaquera+S%C3%A3o+Paulo" target="_blank" rel="noopener">Ver no Google Maps</a>
+      </div>
+    </div>
+    <div class="quotes">
+      <blockquote class="quote"><p>“Ótimo atendimento, serviço excelente e entrega antes do prazo, super recomendo!”</p><footer><b>Ana Keila</b><br>Avaliação no Google</footer></blockquote>
+      <blockquote class="quote"><p>“Contratei os serviços de fechamento de sacada e espelhos para os banheiros.”</p><footer><b>Maria do Carmo Dota Sá</b><br>Avaliação no Google</footer></blockquote>
+      <blockquote class="quote"><p>“Fiz um espelho para sala e outro para o banheiro, adorei. Super recomendo.”</p><footer><b>Cris Ferreira</b><br>Avaliação no Google</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 8. ORÇAMENTO ============ -->
+<section class="sec sec--preto" id="orcamento" aria-labelledby="t-orc">
+  <div class="wrap q">
+    <div class="q__side">
+      <h2 class="display" id="t-orc" data-split>Orçamento em 30 segundos.</h2>
+      <ul class="q__list">
+        <li>Sem compromisso. Você só conversa.</li>
+        <li>Desenhe o tamanho do vidro com o dedo. As medidas vão na mensagem.</li>
+        <li>Não sabe a medida? Sem problema. A gente mede no local.</li>
+      </ul>
+      <p style="margin-top:2rem"><span class="open" data-open><i class="dot"></i><span><b data-open-txt>Aberto agora</b> <small data-open-sub></small></span></span></p>
+    </div>
+    <form class="q__form" id="qform" novalidate>
+      <label class="field" id="f-nome"><span>Seu nome</span><input type="text" id="nome" autocomplete="given-name" required aria-describedby="e-nome"><span class="err" id="e-nome">Diga seu nome para a gente te atender direito.</span></label>
+      <label class="field"><span>Bairro</span><input type="text" id="bairro" list="bairros" autocomplete="off" placeholder="Ex.: Itaquera"></label>
+      <datalist id="bairros"><option value="Itaquera"><option value="Guaianases"><option value="José Bonifácio"><option value="Artur Alvim"><option value="Cidade Líder"><option value="Parque do Carmo"><option value="São Mateus"><option value="Cidade Tiradentes"><option value="Itaim Paulista"><option value="São Miguel Paulista"><option value="Ermelino Matarazzo"><option value="Penha"><option value="Vila Matilde"><option value="Aricanduva"><option value="Sapopemba"><option value="Ponte Rasa"></datalist>
+      <fieldset class="field" id="f-serv"><legend>Tipo de serviço</legend>
+        <div class="chips" id="chips">
+          <label><input type="radio" name="serv" value="Box para banheiro"><span>Box</span></label>
+          <label><input type="radio" name="serv" value="Espelhos"><span>Espelhos</span></label>
+          <label><input type="radio" name="serv" value="Janelas"><span>Janelas</span></label>
+          <label><input type="radio" name="serv" value="Portas de vidro"><span>Portas</span></label>
+          <label><input type="radio" name="serv" value="Sacada ou guarda-corpo"><span>Sacada</span></label>
+          <label><input type="radio" name="serv" value="Tampo ou bancada"><span>Tampo</span></label>
+          <label><input type="radio" name="serv" value="Outro serviço de vidro"><span>Outro</span></label>
+        </div>
+        <span class="err" id="e-serv">Escolha o tipo de serviço.</span>
+      </fieldset>
+      <fieldset class="pane" id="pane"><legend>Tamanho aproximado do vidro</legend>
+        <div class="pane__stage" id="paneStage">
+          <svg class="pane__human" viewBox="0 0 40 100" fill="#fff" aria-hidden="true"><circle cx="20" cy="9" r="8"/><path d="M8 22h24l3 34h-6l-1 44h-8V66h-4v34h-8l-1-44h-6z"/></svg>
+          <div class="pane__glass" id="paneGlass">
+            <span class="pane__dim pane__dim--w" id="dimW">1,20 m</span>
+            <span class="pane__dim pane__dim--h" id="dimH">1,90 m</span>
+            <span class="tape tape--a" aria-hidden="true"></span><span class="tape tape--b" aria-hidden="true"></span>
+            <button class="pane__grip" type="button" id="paneGrip" aria-label="Arrastar para mudar largura e altura. Use as setas do teclado."><svg aria-hidden="true"><use href="#i-resize"/></svg></button>
+          </div>
+        </div>
+        <div class="pane__row">
+          <label>Largura (m)<input type="text" id="fW" inputmode="decimal" autocomplete="off"></label>
+          <label>Altura (m)<input type="text" id="fH" inputmode="decimal" autocomplete="off"></label>
+          <label class="chk"><input type="checkbox" id="noMeasure">Ainda não sei as medidas</label>
+        </div>
+      </fieldset>
+      <div class="bubble" aria-live="polite"><small>Mensagem que vai para o WhatsApp</small><span id="preview"></span></div>
+      <button class="btn btn--wa" type="submit"><svg aria-hidden="true"><use href="#i-wa"/></svg>Enviar pelo WhatsApp</button>
+      <p class="q__fine">A mensagem abre no seu WhatsApp. Nada fica guardado neste site.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ============ 9. ÁREA ATENDIDA ============ -->
+<section class="sec sec--osso" id="area" aria-labelledby="t-area">
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 class="display h2" id="t-area" data-split>Itaquera e toda a Zona Leste.</h2>
+      <p class="lead">A loja fica na Rua São Teodoro, 1070. Daqui a equipe sai para os bairros ao redor.</p>
+    </div>
+    <div class="area">
+      <div class="map" id="map">
+        <svg viewBox="0 0 820 740" role="img" aria-labelledby="mapT"><title id="mapT">Mapa esquemático da Zona Leste de São Paulo, com Itaquera no centro e os bairros atendidos ao redor. Sem escala.</title><g id="mapG"></g></svg>
+      </div>
+      <div>
+        <ul class="bairros" id="bairrosList"></ul>
+        <p class="area__status" id="areaStatus" aria-live="polite">Toque num bairro para ver.</p>
+        <p class="area__fine">Mapa esquemático, fora de escala. Os círculos marcam 4 e 8 km da loja e o pontilhado é o metrô Linha 3-Vermelha. Lista de bairros de exemplo: confirmar com a loja. Não achou o seu? Chame no WhatsApp.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ 10. RODAPÉ ============ -->
+<footer class="sec sec--preto foot" id="contato">
+  <div class="wrap">
+    <div class="foot__cols">
+      <div>
+        <h3>Fale com a gente</h3>
+        <p><a data-wa href="https://wa.me/5511947980013" target="_blank" rel="noopener"><b>WhatsApp (11) 94798-0013</b></a></p>
+        <p><a href="tel:+551125247150">Telefone (11) 2524-7150</a></p>
+        <p><a href="mailto:amavidros@gmail.com">amavidros@gmail.com</a></p>
+      </div>
+      <div>
+        <h3>Onde fica</h3>
+        <address>R. São Teodoro, 1070<br>Itaquera, São Paulo - SP<br>CEP 08290-005</address>
+        <p style="margin-top:.8rem"><a data-maps href="https://www.google.com/maps/search/?api=1&query=A.M.A+Vidros+R.+S%C3%A3o+Teodoro+1070+Itaquera+S%C3%A3o+Paulo" target="_blank" rel="noopener">Abrir rota no Google Maps</a></p>
+      </div>
+      <div>
+        <h3>Horário</h3>
+        <p>Segunda a sexta, até 17h30.<br><span style="color:var(--muda-escuro)">Horário de abertura e de sábado: confirmar com a loja.</span></p>
+        <h3 style="margin-top:1.4rem">Redes</h3>
+        <div class="social"><a href="https://www.instagram.com/amavidrosoficial/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/AmaVidros/" target="_blank" rel="noopener">Facebook</a><a href="https://linktr.ee/amavidros" target="_blank" rel="noopener">Linktree</a></div>
+      </div>
+    </div>
+    <p class="foot__big" data-sheen aria-hidden="true">A.M.A</p>
+    <p class="foot__legal">© 2026 A.M.A Vidros. Modelo de site para apresentação: as imagens são renders 3D de exemplo, os preços são médias de mercado e os horários de abertura precisam ser confirmados.</p>
+  </div>
+</footer>
+
+<div class="fab" id="fab"><a class="btn btn--wa" data-wa href="https://wa.me/5511947980013?text=Oi%2C%20A.M.A%20Vidros!%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg><span class="fab__t">Orçamento</span></a></div>
+
+<!-- Bibliotecas (CDN). A página funciona sem elas, só sem as animações. -->
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Draggable.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/InertiaPlugin.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+
+<script>
+window.addEventListener('DOMContentLoaded',()=>{
+'use strict';
+/* =========================================================
+   CONFIGURAÇÃO — o que trocar quando tiver o material real
+   ========================================================= */
+const CONFIG={
+  whatsapp:'5511947980013',            // número do WhatsApp (só dígitos, com 55)
+  mapsUrl:'https://www.google.com/maps/search/?api=1&query=A.M.A+Vidros+R.+S%C3%A3o+Teodoro+1070+Itaquera+S%C3%A3o+Paulo',
+  // Horário (minutos desde 00:00). 0=domingo. null = fechado.
+  // Google informa fechamento às 17:30. Abertura e sábado: A CONFIRMAR.
+  horario:{0:null,1:[480,1050],2:[480,1050],3:[480,1050],4:[480,1050],5:[480,1050],6:[480,780]}
+};
+/* Fotos reais: coloque o caminho (.webp) e o render 3D de exemplo sai.
+   Ex.: 'g-box':'img/box.webp'  */
+const PHOTOS={antes:'',depois:'','g-box':'','g-boxclaro':'','g-sacada':'','g-sacada2':'','g-espelho':'','g-espelho2':'','g-tampo':'','g-porta':'','g-janela':'','g-vista':''};
+
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+const html=document.documentElement;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const canHover=matchMedia('(hover:hover) and (pointer:fine)').matches;
+const hasG=!!(window.gsap&&window.ScrollTrigger);
+if(hasG&&!reduce)html.classList.add('anim');
+if(hasG)gsap.registerPlugin(ScrollTrigger);
+const waLink=t=>`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(t)}`;
+
+/* =========================================================
+   Three.js, carregado sob demanda (a página funciona sem ele)
+   ========================================================= */
+const glOK=html.classList.contains('gl-wait');
+const late=(p,ms)=>Promise.race([p,new Promise(r=>setTimeout(()=>r(null),ms))]);
+const T3=glOK?late(Promise.all([
+  import('three'),
+  import('three/addons/environments/RoomEnvironment.js'),
+  import('three/addons/geometries/RoundedBoxGeometry.js'),
+  import('three/addons/objects/Reflector.js')
+]).then(([T,a,b,c])=>({T,RoomEnvironment:a.RoomEnvironment,RoundedBoxGeometry:b.RoundedBoxGeometry,Reflector:c.Reflector}))
+  .catch(e=>{console.warn('3D indisponível:',e);return null}),15000):Promise.resolve(null);
+
+/* =========================================================
+   Texturas desenhadas em canvas (nada de foto de banco)
+   ========================================================= */
+const rnd=seed=>{let s=seed%2147483647;if(s<=0)s+=2147483646;return()=>(s=s*16807%2147483647)/2147483647};
+const mkCv=(w,h)=>{const c=document.createElement('canvas');c.width=Math.max(2,Math.round(w));c.height=Math.max(2,Math.round(h));return c};
+const shade=(hex,v)=>{const n=parseInt(hex.slice(1),16),t=v<0?0:255,a=Math.min(1,Math.abs(v)),f=c=>Math.round(c+(t-c)*a);return`rgb(${f(n>>16)},${f(n>>8&255)},${f(n&255)})`};
+
+function drawSkyline(w,h,seed=13){
+  const c=mkCv(w,h),x=c.getContext('2d'),r=rnd(seed);
+  let g=x.createLinearGradient(0,0,0,h);g.addColorStop(0,'#132b40');g.addColorStop(.45,'#4f839c');g.addColorStop(.72,'#e29a64');g.addColorStop(.8,'#f4c48c');g.addColorStop(1,'#f4c48c');
+  x.fillStyle=g;x.fillRect(0,0,w,h);
+  const sx=w*.64,sy=h*.7;g=x.createRadialGradient(sx,sy,0,sx,sy,h*.45);g.addColorStop(0,'rgba(255,238,196,1)');g.addColorStop(.07,'rgba(255,226,172,.92)');g.addColorStop(.3,'rgba(255,200,140,.35)');g.addColorStop(1,'rgba(255,190,130,0)');
+  x.fillStyle=g;x.fillRect(0,0,w,h);
+  for(let i=0;i<9;i++){x.fillStyle=`rgba(255,226,205,${.05+r()*.09})`;const y=h*(.1+r()*.45),cw=w*(.15+r()*.35);x.beginPath();x.ellipse(r()*w,y,cw/2,h*(.006+r()*.012),0,0,6.283);x.fill()}
+  const base=h*.8;
+  [{col:'#41606f',mx:.34,lit:0},{col:'#243d4c',mx:.46,lit:.16},{col:'#0f1c26',mx:.6,lit:.3}].forEach((L,l)=>{
+    let px=-w*.02;
+    while(px<w){
+      const bw=w*(.022+r()*.05),bh=h*(.06+r()*L.mx*.62),top=base-bh+l*h*.012;
+      x.fillStyle=L.col;x.fillRect(px,top,bw,base-top+2);
+      if(r()<.18)x.fillRect(px+bw*.45,top-h*.035,Math.max(2,w*.0015),h*.035);
+      if(L.lit){const cw=w*.0105,ch=h*.021;for(let yy=top+ch*.7;yy<base-ch;yy+=ch)for(let xx=px+cw*.5;xx<px+bw-cw*.6;xx+=cw)if(r()<L.lit){x.fillStyle=r()<.86?'#ffd58a':'#cfe6ff';x.fillRect(xx,yy,cw*.46,ch*.42)}}
+      px+=bw+w*.002*r();
+    }
+  });
+  x.fillStyle='#0a141b';x.fillRect(0,base,w,h-base);
+  for(let i=0;i<260;i++){x.fillStyle=r()<.82?'rgba(255,208,140,.9)':'rgba(205,230,255,.85)';x.fillRect(r()*w,base+Math.pow(r(),.7)*(h-base),w*(.0012+r()*.0025),h*.0035)}
+  return c;
+}
+let skyCache=null,skyBlur=null;const skyline=()=>skyCache||(skyCache=drawSkyline(2048,1100));
+const skylineSoft=()=>{if(skyBlur)return skyBlur;const c=mkCv(2048,1100),x=c.getContext('2d');if('filter'in x)x.filter='blur(3px) saturate(.9)';x.drawImage(skyline(),0,0);return skyBlur=c};
+
+function drawTiles(w,h,{cols=4,rows=4,base='#dddddd',grout='#999999',gap=4,vary=.05,seed=3,stagger=false}={}){
+  const c=mkCv(w,h),x=c.getContext('2d'),r=rnd(seed);x.fillStyle=grout;x.fillRect(0,0,w,h);
+  const tw=w/cols,th=h/rows;
+  for(let j=0;j<rows;j++){const ox=stagger&&j%2?tw/2:0;for(let i=-1;i<=cols;i++){
+    const X=i*tw+ox+gap/2,Y=j*th+gap/2,ww=tw-gap,hh=th-gap;
+    x.fillStyle=shade(base,(r()-.5)*vary*2);x.fillRect(X,Y,ww,hh);
+    const g=x.createLinearGradient(X,Y,X+ww*.3,Y+hh);g.addColorStop(0,'rgba(255,255,255,.08)');g.addColorStop(1,'rgba(0,0,0,.05)');x.fillStyle=g;x.fillRect(X,Y,ww,hh)}}
+  return c;
+}
+function drawPlaster(w,h,base,seed=2){
+  const c=mkCv(w,h),x=c.getContext('2d'),r=rnd(seed);x.fillStyle=base;x.fillRect(0,0,w,h);
+  for(let i=0;i<70;i++){const X=r()*w,Y=r()*h,R0=w*(.04+r()*.14),g=x.createRadialGradient(X,Y,0,X,Y,R0),l=r()<.5;g.addColorStop(0,l?'rgba(255,255,255,.05)':'rgba(0,0,0,.05)');g.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=g;x.fillRect(X-R0,Y-R0,R0*2,R0*2)}
+  for(let i=0;i<7000;i++){x.fillStyle=r()<.5?'rgba(255,255,255,.05)':'rgba(0,0,0,.05)';x.fillRect(r()*w,r()*h,1.5,1.5)}
+  return c;
+}
+function drawPlanks(w,h,base='#8a6a4c',seed=5){
+  const c=mkCv(w,h),x=c.getContext('2d'),r=rnd(seed),rows=6,ph=h/rows;
+  for(let j=0;j<rows;j++){let px=-r()*w*.5;
+    while(px<w){const pw=w*(.35+r()*.45);x.fillStyle=shade(base,(r()-.5)*.28);x.fillRect(px,j*ph,pw,ph);
+      for(let k=0;k<7;k++){x.strokeStyle=`rgba(40,25,10,${.05+r()*.08})`;x.lineWidth=1+r()*2;x.beginPath();const yy=j*ph+r()*ph;x.moveTo(px,yy);x.bezierCurveTo(px+pw*.3,yy+(r()-.5)*ph*.3,px+pw*.6,yy+(r()-.5)*ph*.3,px+pw,yy);x.stroke()}
+      x.fillStyle='rgba(0,0,0,.4)';x.fillRect(px,j*ph,2,ph);px+=pw}
+    x.fillStyle='rgba(0,0,0,.45)';x.fillRect(0,j*ph,w,2)}
+  return c;
+}
+function drawStamp(){
+  const c=mkCv(512,196),x=c.getContext('2d');x.strokeStyle=x.fillStyle='rgba(255,255,255,.95)';x.lineWidth=6;x.beginPath();
+  if(x.roundRect)x.roundRect(8,8,496,180,18);else x.rect(8,8,496,180);x.stroke();x.textBaseline='middle';
+  x.font='700 54px Archivo, Arial, sans-serif';x.fillText('TEMPERADO',34,62);
+  x.font='600 34px Archivo, Arial, sans-serif';x.fillText('NBR 14698 · 8 mm',34,118);
+  x.font='500 25px Archivo, Arial, sans-serif';x.globalAlpha=.8;x.fillText('A.M.A VIDROS · ITAQUERA',34,160);
+  return c;
+}
+
+/* =========================================================
+   Imagens: render 3D de estúdio (ou a foto real de PHOTOS)
+   ========================================================= */
+const LABEL={antes:'Banheiro com cortina',depois:'Banheiro com box','g-box':'Box para banheiro','g-boxclaro':'Box para banheiro','g-sacada':'Guarda-corpo de vidro','g-sacada2':'Fechamento de sacada','g-espelho':'Espelho','g-espelho2':'Espelho redondo','g-tampo':'Tampo de vidro','g-porta':'Porta de vidro','g-janela':'Janela','g-vista':'Vista'};
+function placeholder(k,a,w){
+  const h=Math.round(w/a),c=mkCv(w,h),x=c.getContext('2d');x.fillStyle='#1a1c1d';x.fillRect(0,0,w,h);
+  x.strokeStyle='rgba(255,255,255,.05)';x.lineWidth=2;for(let i=-h;i<w;i+=26){x.beginPath();x.moveTo(i,h);x.lineTo(i+h,0);x.stroke()}
+  x.textAlign='center';x.fillStyle='rgba(255,255,255,.8)';x.font=`600 ${Math.max(14,w*.035)}px Archivo, sans-serif`;x.fillText(LABEL[k]||'Foto do serviço',w/2,h/2);
+  x.fillStyle='rgba(255,255,255,.5)';x.font=`400 ${Math.max(11,w*.022)}px Archivo, sans-serif`;x.fillText('trocar pela foto real',w/2,h/2+Math.max(20,w*.045));
+  return c.toDataURL('image/jpeg',.8);
+}
+let studioP=null;
+const getStudio=()=>studioP||(studioP=T3.then(X=>{try{return X?makeStudio(X):null}catch(e){console.warn(e);return null}}));
+const jobs=new Map();let chain=Promise.resolve();
+let lastScroll=0;addEventListener('scroll',()=>{lastScroll=performance.now()},{passive:true});
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+/* só renderiza com a rolagem parada, para não travar o scroll no celular */
+const idle=async()=>{while(performance.now()-lastScroll<220)await sleep(120);await new Promise(r=>'requestIdleCallback'in window?requestIdleCallback(()=>r(),{timeout:400}):setTimeout(r,30))};
+function getImg(k,a,w){
+  if(PHOTOS[k])return Promise.resolve(PHOTOS[k]);
+  a=Math.round(clamp(a,.5,2.4)*10)/10;w=Math.min(innerWidth<760?1000:1600,Math.ceil(w/200)*200);
+  const id=k+'|'+a+'|'+w;if(jobs.has(id))return jobs.get(id);
+  const p=chain=chain.then(getStudio).then(async S=>{await idle();try{return S?S.render(k,a,w):placeholder(k,a,w)}catch(e){console.warn(e);return placeholder(k,a,w)}});
+  jobs.set(id,p);return p;
+}
+function fillImg(img,aspect,width){
+  if(img.dataset.done)return;img.dataset.done='1';
+  const k=img.dataset.img,r=img.getBoundingClientRect();
+  const a=aspect||(r.width>8&&r.height>8?r.width/r.height:1.6),w=width||Math.max(r.width,320)*Math.min(devicePixelRatio||1,2);
+  getImg(k,a,w).then(u=>{img.onload=()=>img.classList.add('ok');img.src=u;if(PHOTOS[k]){const t=img.closest('.ph');t&&t.classList.add('real')}});
+}
+const lazyImgs=$$('img[data-img]').filter(i=>i.dataset.img!=='g-vista');
+if('IntersectionObserver'in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);fillImg(e.target)}}),{rootMargin:'900px 0px'});lazyImgs.forEach(i=>io.observe(i))}
+else lazyImgs.forEach(i=>fillImg(i));
+
+/* =========================================================
+   Links do WhatsApp e do Maps
+   ========================================================= */
+$$('[data-wa]').forEach(a=>{const u=new URL(a.href);a.href=waLink(u.searchParams.get('text')||'Oi, A.M.A Vidros! Vim pelo site.')});
+$$('[data-maps]').forEach(a=>a.href=CONFIG.mapsUrl);
+$$('[data-wa-svc]').forEach(a=>{a.href=waLink(`Oi, A.M.A Vidros! Quero um orçamento de: ${a.dataset.svc}.`);a.target='_blank';a.rel='noopener';a.setAttribute('aria-label',`${a.dataset.svc}. Pedir orçamento no WhatsApp`)});
+
+/* =========================================================
+   Selo "Aberto agora" (horário de São Paulo)
+   ========================================================= */
+const DIAS=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+const fmt=m=>{const h=Math.floor(m/60),mm=m%60;return mm?`${h}h${String(mm).padStart(2,'0')}`:`${h}h`};
+function nowSP(){const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date());const g=t=>p.find(x=>x.type===t).value;return{d:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')),m:(+g('hour'))*60+(+g('minute'))}}
+function updateOpen(){
+  const {d,m}=nowSP(),h=CONFIG.horario[d];let open=false,txt='',sub='';
+  if(h&&m>=h[0]&&m<h[1]){open=true;txt='Aberto agora';sub='fecha às '+fmt(h[1])}
+  else{let n=null;if(h&&m<h[0])n={dia:'hoje',h:h[0]};else for(let i=1;i<=7;i++){const dd=(d+i)%7;if(CONFIG.horario[dd]){n={dia:i===1?'amanhã':DIAS[dd],h:CONFIG.horario[dd][0]};break}}
+    txt='Fechado agora';sub=n?`abre ${n.dia} às ${fmt(n.h)}`:''}
+  $$('[data-open]').forEach(el=>{el.classList.toggle('is-closed',!open);$('[data-open-txt]',el).textContent=txt;$('[data-open-sub]',el).textContent=sub?'· '+sub:''});
+}
+updateOpen();setInterval(updateOpen,60000);
+
+/* =========================================================
+   Header e botão flutuante
+   ========================================================= */
+const hdr=$('#hdr'),fab=$('#fab'),hero=$('#topo');
+function fabCheck(){fab.classList.toggle('on',scrollY>hero.offsetHeight*.55)}
+const onScroll=()=>{hdr.classList.toggle('is-solid',scrollY>40);fabCheck()};
+addEventListener('scroll',onScroll,{passive:true});
+if('IntersectionObserver'in window){const vis=new Set();const fo=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));fab.classList.toggle('away',vis.size>0)},{rootMargin:'0px 0px -30% 0px'});['#qform','#contato','#svcs'].forEach(q=>{const el=$(q);el&&fo.observe(el)})}
+
+/* =========================================================
+   Lenis + títulos por máscara (GSAP SplitText)
+   ========================================================= */
+let lenis=null;
+if(!reduce&&window.Lenis){lenis=new Lenis({lerp:.1,smoothWheel:true});if(hasG){lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0)}else{const raf=t=>{lenis.raf(t);requestAnimationFrame(raf)};requestAnimationFrame(raf)}}
+$$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const id=a.getAttribute('href');if(id==='#'||id.length<2)return;const t=$(id);if(!t)return;e.preventDefault();
+  if(lenis)lenis.scrollTo(id==='#inicio'?0:t,{offset:-(hdr.offsetHeight-8)});else t.scrollIntoView({behavior:reduce?'auto':'smooth'});
+  if(a.classList.contains('skip')){t.focus({preventScroll:true})}}));
+
+const fontsReady=document.fonts?late(document.fonts.ready,3000):Promise.resolve();
+const canSplit=hasG&&!reduce&&!!window.SplitText;
+if(canSplit){gsap.registerPlugin(SplitText);const st=document.createElement('style');st.textContent='[data-split] .ln-mask{padding:0 .04em .16em;margin:0 -.04em -.16em}';document.head.appendChild(st)}
+function splitReveal(el,{delay=0,scroll=true}={}){
+  if(!canSplit)return;
+  fontsReady.then(()=>SplitText.create(el,{type:'lines,words',mask:'lines',linesClass:'ln',wordsClass:'wd',autoSplit:true,onSplit(self){
+    if(el.dataset.shown)return;
+    return gsap.from(self.words,{yPercent:120,duration:1.1,ease:'expo.out',stagger:.05,delay,onComplete:()=>{el.dataset.shown='1'},
+      scrollTrigger:scroll?{trigger:el,start:'top 88%',once:true}:null});
+  }}));
+}
+$$('[data-split]').forEach(el=>{if(!el.classList.contains('hero__title'))splitReveal(el)});
+
+/* =========================================================
+   Abertura: vidro de box embaçado, em 3D
+   ========================================================= */
+const ring=$('#ring');
+const fogPct=$('#fogPct'),fogBar=$('#fogBar'),fogLabel=$('#fogLabel'),fogStatus=$('#fogStatus'),fogHint=$('#fogHint'),fogSkip=$('#fogSkip');
+const setPct=p=>{fogPct.textContent=p+'%';fogBar.style.setProperty('--p',p+'%')};
+let heroAPI=null,heroGaveUp=false;
+function heroFallback(){
+  if(heroAPI||heroGaveUp)return;heroGaveUp=true;
+  html.classList.remove('gl-wait');hero.classList.remove('fog-on','is-3d');
+  splitReveal($('.hero__title'),{delay:.15,scroll:false});
+}
+setTimeout(()=>{if(!heroAPI)heroFallback()},9000);
+if(hasG&&!reduce)gsap.from(['.hero__kicker','.hero__cta','.open'],{opacity:0,y:20,duration:1,ease:'expo.out',stagger:.12,delay:.5,clearProps:'opacity,transform'});
+
+function drawHeroBack(cv,W,H,M,reg){
+  const PW=W*M,PH=H*M,ox=(PW-W)/2,oy=(PH-H)/2,s=Math.min(Math.min(devicePixelRatio||1,2),3072/PW);
+  cv.width=Math.round(PW*s);cv.height=Math.round(PH*s);const x=cv.getContext('2d');x.setTransform(s,0,0,s,0,0);
+  x.fillStyle='#060708';x.fillRect(0,0,PW,PH);
+  const glow=(cx,cy,r,col)=>{const g=x.createRadialGradient(cx,cy,0,cx,cy,r);g.addColorStop(0,col);g.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=g;x.fillRect(cx-r,cy-r,r*2,r*2)};
+  glow(ox+W*.86,oy+H*.12,Math.max(W,H)*.55,'rgba(143,211,244,.34)');
+  glow(ox+W*.04,oy+H*1.02,Math.max(W,H)*.5,'rgba(255,186,118,.2)');
+  /* azulejo grafite: só aparece quando o vidro limpa */
+  const t=Math.max(54,W/18);x.strokeStyle='rgba(255,255,255,.05)';x.lineWidth=1;
+  for(let X=ox%t;X<PW;X+=t){x.beginPath();x.moveTo(X,0);x.lineTo(X,PH);x.stroke()}
+  for(let Y=oy%(t/2);Y<PH;Y+=t/2){x.beginPath();x.moveTo(0,Y);x.lineTo(PW,Y);x.stroke()}
+  /* fitas de LED do nicho */
+  const led=(cx,rgb,a)=>{let g=x.createLinearGradient(cx-70,0,cx+70,0);g.addColorStop(0,`rgba(${rgb},0)`);g.addColorStop(.5,`rgba(${rgb},${a*.45})`);g.addColorStop(1,`rgba(${rgb},0)`);x.fillStyle=g;x.fillRect(cx-70,0,140,PH);x.fillStyle=`rgba(${rgb},${a})`;x.fillRect(cx-1.5,0,3,PH)};
+  led(ox+W*.7,'143,211,244',.75);led(ox+W*.965,'255,214,160',.6);
+  /* título */
+  const F='"Bricolage Grotesque","Arial Narrow",sans-serif';
+  const setF=px=>{x.font=`800 ${px}px ${F}`;if('fontStretch'in x)x.fontStretch='condensed';if('letterSpacing'in x)x.letterSpacing=`${-px*.022}px`};
+  const opts=[['Vidro limpo,','serviço nota 5,0.'],['Vidro limpo,','serviço','nota 5,0.'],['Vidro','limpo,','serviço','nota 5,0.']];
+  const padX=clamp(W*.045,20,64),maxW=W-padX*2,maxH=Math.max(90,reg.y1-reg.y0),LH=.86;let best=null;
+  opts.forEach(L=>{setF(100);const mw=Math.max(...L.map(l=>x.measureText(l).width));const fs=Math.min(maxW/mw*100,maxH/(L.length*LH),H*.3);if(!best||fs>best.fs*1.04)best={L,fs}});
+  const {L,fs}=best;setF(fs);x.textBaseline='alphabetic';
+  L.forEach((line,i)=>{
+    const y=oy+reg.y1-(L.length-1-i)*fs*LH-fs*.14;let cx=ox+padX;
+    const k=line.indexOf('5,0');const parts=k<0?[[line,'#F1EDE4']]:[[line.slice(0,k),'#F1EDE4'],['5,0','#8FD3F4'],[line.slice(k+3),'#F1EDE4']];
+    parts.forEach(([t,c])=>{if(!t)return;x.fillStyle=c;x.fillText(t,cx,y);cx+=x.measureText(t).width});
+  });
+}
+
+async function heroGL({T,RoomEnvironment,RoundedBoxGeometry}){
+  const host=$('#heroGL');let R;
+  try{R=new T.WebGLRenderer({antialias:true,powerPreference:'high-performance'})}catch(e){return null}
+  const DPR=Math.min(devicePixelRatio||1,1.75);R.setPixelRatio(DPR);R.toneMapping=T.NoToneMapping;host.appendChild(R.domElement);
+  const scene=new T.Scene();scene.background=new T.Color('#060708');
+  const pm=new T.PMREMGenerator(R);scene.environment=pm.fromScene(new RoomEnvironment(),.04).texture;scene.environmentIntensity=.6;pm.dispose();
+  const FOV=30,CZ=7,BZ=-2.6,TH=.07;
+  const cam=new T.PerspectiveCamera(FOV,1,.1,60);
+  /* fundo: título + luzes, desenhado em canvas */
+  const backCv=mkCv(2,2),backTex=new T.CanvasTexture(backCv);backTex.colorSpace=T.SRGBColorSpace;backTex.anisotropy=R.capabilities.getMaxAnisotropy();
+  const back=new T.Mesh(new T.PlaneGeometry(1,1),new T.MeshBasicMaterial({map:backTex,toneMapped:false}));back.position.z=BZ;scene.add(back);
+  /* porta do box: vidro com transmissão + mapa de embaçado */
+  const door=new T.Group();scene.add(door);
+  const fogCv=mkCv(innerWidth<700?512:1024,512),fx=fogCv.getContext('2d'),fogTex=new T.CanvasTexture(fogCv);
+  const gM=new T.MeshPhysicalMaterial({color:0xffffff,roughness:reduce?0:.62,roughnessMap:fogTex,transmission:1,thickness:TH,ior:1.5,attenuationColor:new T.Color('#e2f6ff'),attenuationDistance:5,specularIntensity:1});
+  const hM=new T.MeshBasicMaterial({color:'#d3e2e9',transparent:true,opacity:reduce?0:.3,alphaMap:fogTex,depthWrite:false,toneMapped:false});
+  const pane=new T.Mesh(new T.BufferGeometry(),gM);door.add(pane);
+  const haze=new T.Mesh(new T.PlaneGeometry(1,1),hM);haze.position.z=TH/2+.002;door.add(haze);
+  const metal=new T.MeshStandardMaterial({color:'#dfe4e6',metalness:1,roughness:.14});
+  const handle=new T.Group();door.add(handle);
+  const bar=new T.Mesh(new T.CylinderGeometry(.026,.026,1.05,24),metal);bar.position.z=TH/2+.1;handle.add(bar);
+  [-.38,.38].forEach(y=>{const s=new T.Mesh(new T.CylinderGeometry(.016,.016,.1,16),metal);s.rotation.x=Math.PI/2;s.position.set(0,y,TH/2+.05);handle.add(s)});
+  const stTex=new T.CanvasTexture(drawStamp());stTex.colorSpace=T.SRGBColorSpace;
+  const stamp=new T.Mesh(new T.PlaneGeometry(.5,.19),new T.MeshBasicMaterial({map:stTex,transparent:true,opacity:.42,depthWrite:false,toneMapped:false}));stamp.position.z=TH/2+.004;door.add(stamp);
+  /* gotas de verdade: pequenas lentes que refratam o fundo */
+  const NDROP=reduce?0:95,NDRIP=14;
+  const dM=new T.MeshPhysicalMaterial({color:'#eef7fb',roughness:0,transmission:.82,thickness:.35,ior:1.33,specularIntensity:1,clearcoat:1,envMapIntensity:3.2,attenuationColor:new T.Color('#cfe6f0'),attenuationDistance:.6});
+  const drops=new T.InstancedMesh(new T.SphereGeometry(1,18,12),dM,NDROP+NDRIP);drops.instanceMatrix.setUsage(T.DynamicDrawUsage);door.add(drops);
+  const D=[],drips=new Array(NDRIP).fill(null);
+
+  let W=1,H=1,vw0=1,vh0=1,pw=1,ph=1,left=0,baseX=0,pxU=1,pxC=1,brushPx=80,brushC=10;
+  const COLS=30,TARGET=.5;let ROWS=18,grid=new Uint8Array(COLS*ROWS),cleared=0,done=reduce,touched=false,last=null;
+  let dirty=true,vis=true,raf=0,slide=0,dropK=1;const camT={x:0,y:0},camC={x:0,y:0},intro={z:0,s:0};
+
+  const m4=new T.Matrix4(),q0=new T.Quaternion(),v3=new T.Vector3(),s3=new T.Vector3();
+  function setDrop(i,d){const k=d?d.alive*dropK:0;if(!k){m4.makeScale(0,0,0)}else{v3.set((d.u-.5)*pw,(d.v-.5)*ph,TH/2+d.r*.1);s3.set(d.r*k,d.r*k*1.08,d.r*.42*k);m4.compose(v3,q0,s3)}drops.setMatrixAt(i,m4)}
+  function syncDrops(){D.forEach((d,i)=>setDrop(i,d));drips.forEach((d,j)=>setDrop(NDROP+j,d));drops.instanceMatrix.needsUpdate=true}
+  function region(){const hr=hero.getBoundingClientRect(),t=$('.hero__top').getBoundingClientRect(),b=$('.hero__bottom').getBoundingClientRect();return{y0:t.bottom-hr.top+16,y1:b.top-hr.top-8}}
+  function paintFog(){
+    const w=fogCv.width,h=fogCv.height,r=rnd(7);fx.globalCompositeOperation='source-over';
+    if(done){fx.fillStyle='#000';fx.fillRect(0,0,w,h);fogTex.needsUpdate=true;return}
+    fx.fillStyle='#fff';fx.fillRect(0,0,w,h);
+    for(let i=0;i<44;i++){const X=r()*w,Y=r()*h,R0=w*(.04+r()*.16),g=fx.createRadialGradient(X,Y,0,X,Y,R0);g.addColorStop(0,`rgba(120,120,120,${.12+r()*.22})`);g.addColorStop(1,'rgba(120,120,120,0)');fx.fillStyle=g;fx.fillRect(X-R0,Y-R0,R0*2,R0*2)}
+    for(let i=0;i<9;i++){const X=r()*w,Y=r()*h*.7,l=h*(.05+r()*.16),lw=Math.max(1,pxC*(1+r()*1.6)/pxU);fx.fillStyle='rgba(70,70,70,.75)';fx.fillRect(X,Y,lw,l);fx.beginPath();fx.arc(X+lw/2,Y+l,lw*1.6,0,6.283);fx.fill()}
+    const id=fx.getImageData(0,0,w,h),dd=id.data;for(let i=0;i<dd.length;i+=4){const n=(Math.random()-.5)*30;dd[i]=dd[i+1]=dd[i+2]=clamp(dd[i]+n,0,255)}fx.putImageData(id,0,0);
+    D.forEach(d=>{const X=d.u*w,Y=(1-d.v)*h,rr=d.r*pxC*1.35,g=fx.createRadialGradient(X,Y,0,X,Y,rr);g.addColorStop(0,'rgba(0,0,0,.7)');g.addColorStop(1,'rgba(0,0,0,0)');fx.fillStyle=g;fx.fillRect(X-rr,Y-rr,rr*2,rr*2)});
+    fogTex.needsUpdate=true;
+  }
+  function seedDrops(){
+    D.length=0;const r=rnd(11),u0=(-vw0/2-left)/pw,v0=(ph-vh0)/2/ph;
+    for(let i=0;i<NDROP;i++){const px=Math.pow(r(),2.6)*6.5+2;D.push({u:u0+r()*(1-u0),v:v0+r()*(1-2*v0),r:px/pxU,alive:1})}
+  }
+  function layout(){
+    W=hero.clientWidth;H=hero.clientHeight;R.setSize(W,H,false);cam.aspect=W/H;cam.updateProjectionMatrix();
+    const t=Math.tan(FOV*Math.PI/360);vh0=2*CZ*t;vw0=vh0*cam.aspect;pxU=H/vh0;
+    const vhB=2*(CZ-BZ)*t,vwB=vhB*cam.aspect,M=1.16;back.scale.set(vwB*M,vhB*M,1);
+    drawHeroBack(backCv,W,H,M,region());backTex.needsUpdate=true;
+    const mob=W<700,right=-vw0/2+vw0*(mob?.9:.86);left=-vw0/2-vw0*.16;pw=right-left;ph=vh0*1.24;baseX=(left+right)/2;
+    pane.geometry.dispose();const g=new RoundedBoxGeometry(pw,ph,TH,3,.014),P=g.attributes.position,U=g.attributes.uv;
+    for(let i=0;i<P.count;i++)U.setXY(i,P.getX(i)/pw+.5,P.getY(i)/ph+.5);U.needsUpdate=true;pane.geometry=g;
+    haze.scale.set(pw,ph,1);
+    handle.position.set(pw/2-(mob?.26:.34),vh0*(mob?.31:.26),0);handle.scale.setScalar(mob?.75:1);
+    stamp.position.set(pw/2-(mob?.62:1.22),(mob?-vh0*.02:vh0*.3),TH/2+.004);stamp.scale.setScalar(mob?.8:1);
+    fogCv.height=Math.round(fogCv.width*ph/pw);pxC=fogCv.width/pw;
+    brushPx=clamp(W*.11,58,110);brushC=brushPx/pxU*pxC;ring.style.width=ring.style.height=brushPx*2+'px';
+    ROWS=Math.max(6,Math.round(COLS*H/W));grid=new Uint8Array(COLS*ROWS);cleared=0;
+    seedDrops();paintFog();syncDrops();dirty=true;
+  }
+  function stampC(u,v){const X=u*fogCv.width,Y=(1-v)*fogCv.height,r=brushC,g=fx.createRadialGradient(X,Y,r*.3,X,Y,r);g.addColorStop(0,'rgba(0,0,0,1)');g.addColorStop(1,'rgba(0,0,0,0)');fx.fillStyle=g;fx.beginPath();fx.arc(X,Y,r,0,6.283);fx.fill()}
+  function markGrid(x,y){const cw=W/COLS,ch=H/ROWS,rr=brushPx*.6;const c0=Math.max(0,Math.floor((x-rr)/cw)),c1=Math.min(COLS-1,Math.floor((x+rr)/cw)),r0=Math.max(0,Math.floor((y-rr)/ch)),r1=Math.min(ROWS-1,Math.floor((y+rr)/ch));
+    for(let r=r0;r<=r1;r++)for(let c=c0;c<=c1;c++){const dx=(c+.5)*cw-x,dy=(r+.5)*ch-y;if(dx*dx+dy*dy<rr*rr&&!grid[r*COLS+c]){grid[r*COLS+c]=1;cleared++}}}
+  const ray=new T.Raycaster(),ndc=new T.Vector2();
+  function toUV(sx,sy){ndc.set(sx/W*2-1,-(sy/H)*2+1);ray.setFromCamera(ndc,cam);const h=ray.intersectObject(pane,false)[0];if(!h)return null;const p=pane.worldToLocal(h.point);return{u:p.x/pw+.5,v:p.y/ph+.5}}
+  function spawnDrip(u,v){let j=drips.findIndex(d=>!d);if(j<0)j=Math.floor(Math.random()*NDRIP);const px=3+Math.random()*3.5;drips[j]={u,v,r:px/pxU,alive:1,vy:0,stop:v-(.1+Math.random()*.32)*vh0/ph}}
+  function tickDrips(){
+    let moved=false;drips.forEach(d=>{if(!d||d.v<=d.stop)return;moved=true;d.vy=Math.min(d.vy+.0000045*vh0/ph*60,.0045*vh0/ph);d.v-=d.vy;d.u+=Math.sin(d.v*90)*.00003;
+      const X=d.u*fogCv.width,Y=(1-d.v)*fogCv.height;fx.fillStyle='#000';fx.beginPath();fx.arc(X,Y,d.r*pxC*.85,0,6.283);fx.fill()});
+    if(moved){fogTex.needsUpdate=true;syncDrops()}return moved;
+  }
+  function wipe(sx,sy){
+    if(done)return;if(!touched){touched=true;hero.classList.add('touched')}
+    const uv=toUV(sx,sy);if(!uv){last=null;return}
+    if(last){const du=uv.u-last.u,dv=uv.v-last.v,dpx=Math.hypot(du*fogCv.width,dv*fogCv.height),st=brushC*.3;for(let t=st;t<dpx;t+=st)stampC(last.u+du*t/dpx,last.v+dv*t/dpx)}
+    stampC(uv.u,uv.v);last=uv;fogTex.needsUpdate=true;
+    const ru=brushC/fogCv.width,rv=brushC/fogCv.height;D.forEach(d=>{if(d.alive&&((d.u-uv.u)/ru)**2+((d.v-uv.v)/rv)**2<.8)d.alive=0});
+    if(Math.random()<.09)spawnDrip(uv.u+(Math.random()-.5)*ru*1.2,uv.v-rv*.75);
+    markGrid(sx,sy);syncDrops();dirty=true;kick();
+    const p=Math.min(100,Math.floor(cleared/(COLS*ROWS)/TARGET*100));setPct(p);if(p>=100)finish();
+  }
+  function finish(){
+    if(done)return;done=true;setPct(100);fogLabel.textContent='Vidro limpo';hero.classList.add('fog-done');hero.classList.remove('fog-on','ring-on');fogStatus.textContent='Vidro limpo.';
+    const o={r:gM.roughness,h:hM.opacity,k:1},upd=()=>{gM.roughness=o.r;hM.opacity=o.h;dropK=o.k;syncDrops();dirty=true;kick()};
+    if(window.gsap&&!reduce)gsap.to(o,{r:0,h:0,k:0,duration:1.5,ease:'power2.inOut',onUpdate:upd});else{o.r=o.h=o.k=0;upd()}
+  }
+  function frame(){
+    raf=0;if(!vis||document.hidden)return;
+    const k=reduce?1:.06;camC.x+=(camT.x-camC.x)*k;camC.y+=(camT.y-camC.y)*k;
+    if(Math.abs(camT.x-camC.x)+Math.abs(camT.y-camC.y)>.0004)dirty=true;
+    if(!done&&tickDrips())dirty=true;
+    if(dirty){dirty=false;cam.position.set(camC.x*.5,-camC.y*.3,CZ+intro.z);cam.lookAt(0,0,BZ*.35);door.position.x=baseX+slide+intro.s;R.render(scene,cam)}
+    raf=requestAnimationFrame(frame);
+  }
+  const kick=()=>{if(!raf&&vis)raf=requestAnimationFrame(frame)};
+
+  await late(document.fonts?document.fonts.load('800 100px "Bricolage Grotesque"'):Promise.resolve(),2500);
+  if(heroGaveUp){R.dispose();host.innerHTML='';return null}
+  hero.classList.add('is-3d');
+  layout();
+  /* eventos */
+  const coords=e=>{const r=hero.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
+  hero.addEventListener('pointerdown',e=>{if(e.target.closest('a,button'))return;last=null;wipe(...coords(e))});
+  hero.addEventListener('pointermove',e=>{
+    const[x,y]=coords(e);if(!reduce){camT.x=x/W-.5;camT.y=y/H-.5;kick()}
+    if(done)return;
+    const onUI=e.target.closest('a,button,.fog-hint');
+    if(e.pointerType==='mouse'){ring.style.transform=`translate(${x-brushPx}px,${y-brushPx}px)`;hero.classList.toggle('ring-on',!onUI);if(onUI){last=null;return}wipe(x,y)}
+    else if(e.buttons)wipe(x,y);
+  });
+  hero.addEventListener('pointerleave',()=>{last=null;hero.classList.remove('ring-on')});hero.addEventListener('pointerup',()=>{last=null});
+  if(!reduce){
+    fogLabel.textContent=canHover?'Passe o mouse para desembaçar':'Deslize de lado para desembaçar';
+    fogSkip.tabIndex=0;fogHint.removeAttribute('aria-hidden');fogHint.setAttribute('role','group');fogHint.setAttribute('aria-label','Abertura interativa: desembaçar o vidro');
+    fogSkip.addEventListener('click',()=>{if(done)return;fx.fillStyle='#000';fx.fillRect(0,0,fogCv.width,fogCv.height);fogTex.needsUpdate=true;D.forEach(d=>d.alive=0);finish()});
+    addEventListener('scroll',()=>{slide=-clamp(scrollY/H,0,1)*vw0*.7;dirty=true;kick()},{passive:true});
+  }else{hero.classList.add('fog-done');hero.classList.remove('fog-on');fogLabel.textContent='Vidro limpo';setPct(100)}
+  let rw=innerWidth,rh=hero.clientHeight;
+  addEventListener('resize',()=>{if(Math.abs(innerWidth-rw)>40||Math.abs(hero.clientHeight-rh)>120){rw=innerWidth;rh=hero.clientHeight;layout();kick()}});
+  if('IntersectionObserver'in window)new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis){dirty=true;kick()}}).observe(hero);
+  document.addEventListener('visibilitychange',()=>{dirty=true;kick()});
+  /* entrada: o título aparece nítido e a porta embaçada desliza por cima */
+  if(window.gsap&&!reduce){
+    intro.z=2.4;intro.s=-vw0*1.15;
+    gsap.timeline({onUpdate:()=>{dirty=true;kick()}})
+      .to(intro,{z:0,duration:2.8,ease:'expo.out'},0)
+      .to(intro,{s:0,duration:1.7,ease:'power3.inOut'},.55)
+      .from('#fogHint',{opacity:0,y:-12,duration:.8,ease:'expo.out',clearProps:'opacity,transform'},1.7);
+  }
+  R.render(scene,cam);
+  hero.classList.add('is-3d');html.classList.remove('gl-wait');kick();
+  return {finish};
+}
+T3.then(async X=>{
+  if(!X)return heroFallback();if(heroGaveUp)return;
+  try{heroAPI=await heroGL(X)}catch(e){console.warn(e)}
+  if(!heroAPI){heroAPI=null;heroFallback()}
+});
+
+/* =========================================================
+   Movimento ligado à rolagem (GSAP)
+   ========================================================= */
+if(hasG&&!reduce){
+  /* galeria: película azul que descola */
+  $$('.tile').forEach((t,i)=>{
+    const fm=document.createElement('span');fm.className='film';fm.setAttribute('aria-hidden','true');fm.innerHTML='<span class="film__in"></span><span class="film__flap"></span>';t.appendChild(fm);
+    gsap.to(fm,{'--p':1,duration:1.5,ease:'power2.inOut',delay:(i%3)*.12,scrollTrigger:{trigger:t,start:'top 78%',once:true},onComplete:()=>fm.remove()});
+    gsap.fromTo($('img',t),{scale:1.15},{scale:1,ease:'none',scrollTrigger:{trigger:t,start:'top bottom',end:'bottom top',scrub:true}});
+  });
+  gsap.from('.svcs li',{opacity:0,y:30,duration:.9,ease:'expo.out',stagger:.07,scrollTrigger:{trigger:'.svcs',start:'top 85%',once:true}});
+  gsap.from('.quote',{opacity:0,y:40,duration:1,ease:'expo.out',stagger:.12,scrollTrigger:{trigger:'.quotes',start:'top 85%',once:true}});
+  const sc=$('#score'),ct=$('#count'),o={n:0};
+  ScrollTrigger.create({trigger:'#score',start:'top 80%',once:true,onEnter:()=>{gsap.to(o,{n:1,duration:1.8,ease:'power3.out',onUpdate:()=>{sc.textContent=(5*o.n).toFixed(1).replace('.',',');ct.textContent=Math.round(290*o.n)}})}});
+  const baEl=$('#ba');ScrollTrigger.create({trigger:baEl,start:'top 65%',once:true,onEnter:()=>{const p={x:50};gsap.timeline().to(p,{x:28,duration:.9,ease:'power2.inOut',onUpdate:()=>setBA(p.x)}).to(p,{x:70,duration:1.1,ease:'power2.inOut',onUpdate:()=>setBA(p.x)}).to(p,{x:50,duration:.8,ease:'power2.inOut',onUpdate:()=>setBA(p.x)})}});
+}
+
+/* =========================================================
+   Como funciona: a trena que desenrola com a rolagem
+   ========================================================= */
+(function(){
+  const tr=$('#trena'),track=$('#trenaTrack'),tape=$('#trenaTape'),tip=$('#trenaTip'),nums=$('#trenaNums'),cnt=$('#trenaCount'),steps=$$('.tstep',tr);
+  const LEN=+getComputedStyle(tr).getPropertyValue('--len')||300;
+  for(let c=10;c<LEN;c+=10){const s=document.createElement('span');s.textContent=c%100===0?(c/100)+' m':c;if(c%100===0)s.className='m';s.style.left=`calc(${c} * var(--cm))`;nums.appendChild(s)}
+  if(!hasG||reduce)return;
+  if(matchMedia('(max-width:759px)').matches){
+    tr.classList.add('is-v');const o={p:0};
+    const v=p=>{const h=track.offsetHeight-tape.offsetTop,L=p*h;tape.style.setProperty('--ext',L+'px');let n=0;steps.forEach(s=>{const on=s.offsetTop<tape.offsetTop+L+40;s.classList.toggle('on',on);if(on)n++})};
+    v(0);gsap.to(o,{p:1,ease:'none',onUpdate:()=>v(o.p),scrollTrigger:{trigger:track,start:'top 62%',end:'bottom 62%',scrub:.5}});
+    return;
+  }
+  tr.classList.add('is-h');
+  let D=0,L0=0,x0=0,TL=0;
+  const measure=()=>{x0=tape.offsetLeft;TL=tape.offsetWidth;L0=Math.max(80,innerWidth*.8-x0);D=Math.max(0,x0+TL-innerWidth*.8)};
+  const A=.2;
+  function apply(p){
+    let x=0,L;if(p<A)L=L0*(p/A);else{const q=(p-A)/(1-A);x=-q*D;L=L0+q*D}L=Math.min(L,TL);
+    track.style.transform=`translate3d(${x}px,0,0)`;tape.style.setProperty('--ext',L+'px');tip.style.transform=`translateX(${L}px)`;
+    let n=0;steps.forEach(s=>{const on=s.offsetLeft-x0<L-6;s.classList.toggle('on',on);if(on)n++});cnt.textContent=n;
+  }
+  measure();apply(0);
+  const o={p:0};
+  gsap.to(o,{p:1,ease:'none',onUpdate:()=>apply(o.p),scrollTrigger:{trigger:tr,start:'top top',end:()=>'+='+Math.round((D+innerHeight*.4)/(1-A)),pin:true,scrub:.6,invalidateOnRefresh:true,onRefresh:()=>{measure();apply(o.p)}}});
+})();
+
+/* =========================================================
+   Serviços: imagem que segue o mouse
+   ========================================================= */
+if(canHover){
+  const fol=$('#follow'),list=$('#svcs'),rows=$$('.svc',list);
+  rows.forEach(r=>{const im=document.createElement('img');im.alt='';im.dataset.img=$('.svc__thumb',r).dataset.img;fol.appendChild(im)});
+  const ims=$$('img',fol);
+  if('IntersectionObserver'in window){const o=new IntersectionObserver(es=>{if(es[0].isIntersecting){o.disconnect();ims.forEach(i=>fillImg(i,.8,480))}},{rootMargin:'600px 0px'});o.observe(list)}else ims.forEach(i=>fillImg(i,.8,480));
+  let tx=0,ty=0,cx=0,cy=0,vis=false,raf=0;
+  const loop=()=>{cx+=(tx-cx)*(reduce?1:.14);cy+=(ty-cy)*(reduce?1:.14);const rot=reduce?0:clamp((tx-cx)*.05,-8,8);fol.style.transform=`translate3d(${cx}px,${cy}px,0) translate(-50%,-55%) rotate(${rot}deg)`;raf=vis?requestAnimationFrame(loop):0};
+  const show=(i,x,y)=>{ims.forEach((m,j)=>m.classList.toggle('on',i===j));fol.classList.add('on');if(!vis){vis=true;cx=tx=x;cy=ty=y;if(!raf)raf=requestAnimationFrame(loop)}};
+  rows.forEach((r,i)=>{r.addEventListener('pointerenter',e=>show(i,e.clientX,e.clientY));r.addEventListener('focus',()=>{const b=r.getBoundingClientRect();show(i,innerWidth*.7,b.top+b.height/2)})});
+  rows.forEach(r=>r.addEventListener('blur',()=>{vis=false;fol.classList.remove('on')}));
+  list.addEventListener('pointermove',e=>{tx=e.clientX;ty=e.clientY});
+  list.addEventListener('pointerleave',()=>{vis=false;fol.classList.remove('on')});
+  if('IntersectionObserver'in window)new IntersectionObserver(es=>{if(!es[0].isIntersecting){vis=false;fol.classList.remove('on')}}).observe(list);
+}
+
+/* =========================================================
+   Antes e depois
+   ========================================================= */
+const ba=$('#ba'),baH=$('#baHandle');let baX=50,drag=false;
+function setBA(p){baX=clamp(p,0,100);ba.style.setProperty('--x',baX+'%');baH.setAttribute('aria-valuenow',Math.round(baX))}
+const baFrom=e=>{const r=ba.getBoundingClientRect();setBA((e.clientX-r.left)/r.width*100)};
+ba.addEventListener('pointerdown',e=>{drag=true;ba.setPointerCapture(e.pointerId);baFrom(e)});
+ba.addEventListener('pointermove',e=>{if(drag)baFrom(e)});
+['pointerup','pointercancel'].forEach(t=>ba.addEventListener(t,()=>{drag=false}));
+baH.addEventListener('keydown',e=>{const k={ArrowLeft:-5,ArrowDown:-5,ArrowRight:5,ArrowUp:5,PageDown:-20,PageUp:20}[e.key];if(k!==undefined){e.preventDefault();setBA(baX+k)}else if(e.key==='Home'){e.preventDefault();setBA(0)}else if(e.key==='End'){e.preventDefault();setBA(100)}});
+
+/* Galeria: brilho que segue o mouse */
+$$('.tile').forEach(t=>t.addEventListener('pointermove',e=>{const r=t.getBoundingClientRect();t.style.setProperty('--mx',(e.clientX-r.left)/r.width*100+'%');t.style.setProperty('--my',(e.clientY-r.top)/r.height*100+'%')}));
+
+/* =========================================================
+   Orçamento: vidro arrastável + mensagem
+   ========================================================= */
+const stage=$('#paneStage'),glass=$('#paneGlass'),grip=$('#paneGrip'),pane=$('#pane');
+const fW=$('#fW'),fH=$('#fH'),dimW=$('#dimW'),dimH=$('#dimH'),noM=$('#noMeasure');
+const MAXW=3,MAXH=2.4;let mw=1.2,mh=1.9;
+const br=n=>n.toFixed(2).replace('.',',');
+function applyPane(upd=true){
+  glass.style.width=(mw/MAXW*100)+'%';glass.style.height=(mh/MAXH*100)+'%';
+  dimW.textContent=br(mw)+' m';dimH.textContent=br(mh)+' m';
+  if(upd){fW.value=br(mw);fH.value=br(mh)}preview();
+}
+const snap=v=>Math.round(v*20)/20;
+let gd=false;
+const gripMove=e=>{const r=stage.getBoundingClientRect();mw=clamp(snap((e.clientX-r.left)/r.width*MAXW),.3,MAXW);mh=clamp(snap((r.bottom-e.clientY)/r.height*MAXH),.3,MAXH);applyPane()};
+grip.addEventListener('pointerdown',e=>{gd=true;grip.setPointerCapture(e.pointerId);e.preventDefault()});
+grip.addEventListener('pointermove',e=>{if(gd)gripMove(e)});
+['pointerup','pointercancel'].forEach(t=>grip.addEventListener(t,()=>gd=false));
+grip.addEventListener('keydown',e=>{const s=e.shiftKey?.2:.05,m={ArrowRight:[s,0],ArrowLeft:[-s,0],ArrowUp:[0,s],ArrowDown:[0,-s]}[e.key];if(!m)return;e.preventDefault();mw=clamp(snap(mw+m[0]),.3,MAXW);mh=clamp(snap(mh+m[1]),.3,MAXH);applyPane()});
+const parse=v=>parseFloat(String(v).replace(',','.'));
+[[fW,'w'],[fH,'h']].forEach(([el,k])=>el.addEventListener('input',()=>{const v=parse(el.value);if(isNaN(v))return;if(k==='w')mw=clamp(v,.3,MAXW);else mh=clamp(v,.3,MAXH);applyPane(false)}));
+[fW,fH].forEach(el=>el.addEventListener('blur',()=>{if(isNaN(parse(el.value)))applyPane();else{el.value=br(el===fW?mw:mh)}}));
+noM.addEventListener('change',()=>{pane.classList.toggle('off',noM.checked);[fW,fH,grip].forEach(x=>x.disabled=noM.checked);preview()});
+
+const nome=$('#nome'),bairro=$('#bairro'),prev=$('#preview');
+const serv=()=>{const c=$('input[name=serv]:checked');return c?c.value:''};
+function buildMsg(){
+  const n=nome.value.trim(),b=bairro.value.trim(),s=serv();
+  let t=`Oi, A.M.A Vidros! Aqui é ${n||'[seu nome]'}${b?`, do bairro ${b}`:''}.\nQuero um orçamento de: ${s||'[tipo de serviço]'}.\n`;
+  t+=noM.checked?'Ainda não tenho as medidas.':`Medidas aproximadas: ${br(mw)} m de largura por ${br(mh)} m de altura.`;
+  return t}
+function preview(){prev.textContent=buildMsg()}
+[nome,bairro].forEach(x=>x.addEventListener('input',()=>{preview();x.closest('.field').classList.remove('bad')}));
+$$('input[name=serv]').forEach(x=>x.addEventListener('change',()=>{preview();$('#f-serv').classList.remove('bad')}));
+nome.addEventListener('blur',()=>{if(!nome.value.trim())$('#f-nome').classList.add('bad')});
+$('#qform').addEventListener('submit',e=>{
+  e.preventDefault();let ok=true;
+  if(!nome.value.trim()){$('#f-nome').classList.add('bad');ok=false;nome.focus()}
+  if(!serv()){$('#f-serv').classList.add('bad');if(ok)$('input[name=serv]').focus();ok=false}
+  if(!ok)return;window.open(waLink(buildMsg()),'_blank','noopener');
+});
+applyPane();
+
+/* =========================================================
+   Mapa esquemático da Zona Leste
+   ========================================================= */
+const AREA=[
+ {id:'itaquera',n:'Itaquera',lat:-23.5400,lon:-46.4550,major:1},
+ {id:'guaianases',n:'Guaianases',lat:-23.5440,lon:-46.4120,major:1},
+ {id:'josebonifacio',n:'José Bonifácio',lat:-23.5500,lon:-46.4330,major:1,lab:[0,34,'middle']},
+ {id:'arturalvim',n:'Artur Alvim',lat:-23.5440,lon:-46.4850,major:1,lab:[0,34,'middle']},
+ {id:'cidadelider',n:'Cidade Líder',lat:-23.5690,lon:-46.4800,major:1},
+ {id:'parquedocarmo',n:'Parque do Carmo',lat:-23.5800,lon:-46.4600},
+ {id:'saomateus',n:'São Mateus',lat:-23.6070,lon:-46.4770},
+ {id:'cidadetiradentes',n:'Cidade Tiradentes',lat:-23.5880,lon:-46.4060},
+ {id:'itaimpaulista',n:'Itaim Paulista',lat:-23.4930,lon:-46.3980},
+ {id:'saomiguel',n:'São Miguel Paulista',lat:-23.4950,lon:-46.4440,lab:[0,30,'middle']},
+ {id:'ermelino',n:'Ermelino Matarazzo',lat:-23.4890,lon:-46.4720},
+ {id:'penha',n:'Penha',lat:-23.5280,lon:-46.5400},
+ {id:'vilamatilde',n:'Vila Matilde',lat:-23.5400,lon:-46.5230},
+ {id:'aricanduva',n:'Aricanduva',lat:-23.5600,lon:-46.5050},
+ {id:'sapopemba',n:'Sapopemba',lat:-23.6150,lon:-46.5130},
+ {id:'ponterasa',n:'Ponte Rasa',lat:-23.5230,lon:-46.4950}
+];
+const LAT0=-23.482,LON0=-46.548,PXKM=44,COS=Math.cos(23.54*Math.PI/180);
+const px=a=>({x:60+(a.lon-LON0)*111*COS*PXKM,y:50+(LAT0-a.lat)*111*PXKM});
+AREA.forEach(a=>Object.assign(a,px(a)));
+const NS='http://www.w3.org/2000/svg',mk=(t,at,p)=>{const e=document.createElementNS(NS,t);for(const k in at)e.setAttribute(k,at[k]);p&&p.appendChild(e);return e};
+const G=$('#mapG'),it=AREA[0];
+for(let i=0;i<=800;i+=50){mk('path',{d:`M${i} 0V740`,stroke:'#fff','stroke-opacity':.06},G);mk('path',{d:`M0 ${i}H800`,stroke:'#fff','stroke-opacity':.06},G)}
+[4,8].forEach(k=>mk('circle',{cx:it.x,cy:it.y,r:k*PXKM,fill:'none',stroke:'#8FD3F4','stroke-opacity':.28,'stroke-dasharray':'4 8'},G));
+const pa=AREA.find(a=>a.id==='penha'),aa=AREA.find(a=>a.id==='arturalvim');
+mk('path',{d:`M${pa.x} ${pa.y} L${(pa.x+aa.x)/2} ${pa.y+8} L${aa.x} ${aa.y} L${it.x-16} ${it.y}`,fill:'none',stroke:'#8FD3F4','stroke-width':3,'stroke-dasharray':'2 7','stroke-linecap':'round'},G);
+const nN=mk('text',{x:780,y:44,'font-size':20,'text-anchor':'middle'},G);nN.textContent='N ↑';
+const lg=mk('text',{x:40,y:40,'font-size':16,class:'legend',style:'font-weight:500;opacity:.8'},G);lg.textContent='Sem escala. Círculos a 4 e 8 km da loja. Pontilhado: metrô Linha 3-Vermelha.';
+const hq=mk('g',{class:'hq'},G);mk('circle',{cx:it.x,cy:it.y,r:14},hq);mk('circle',{cx:it.x,cy:it.y,r:14,class:'ring'},hq);
+const ht=mk('text',{x:it.x+22,y:it.y-18,'font-size':27,style:'font-weight:800'},hq);ht.textContent='A.M.A em Itaquera';
+const pins={},chips={};
+const ul=$('#bairrosList'),status=$('#areaStatus');
+AREA.forEach(a=>{
+  if(a.id!=='itaquera'){const g=mk('g',{class:'pin '+(a.major?'major':'minor'),tabindex:0,role:'button','aria-label':a.n},G);mk('circle',{class:'c',cx:a.x,cy:a.y,r:8},g);const east=a.x>560,L=a.lab;const t=mk('text',L?{x:a.x+L[0],y:a.y+L[1],'text-anchor':L[2]}:east?{x:a.x-14,y:a.y+7,'text-anchor':'end'}:{x:a.x+14,y:a.y+7},g);t.textContent=a.n;pins[a.id]=g;
+    g.addEventListener('click',()=>pick(a));g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(a)}});
+    g.addEventListener('mouseenter',()=>hi(a.id,1));g.addEventListener('mouseleave',()=>hi(a.id,0))}
+  const li=document.createElement('li'),b=document.createElement('button');b.type='button';b.textContent=a.n;li.appendChild(b);ul.appendChild(li);chips[a.id]=b;b.addEventListener('click',()=>pick(a));
+});
+function hi(id,on){pins[id]&&pins[id].classList.toggle('on',!!on)}
+function pick(a){Object.keys(chips).forEach(k=>{chips[k].classList.toggle('on',k===a.id);pins[k]&&pins[k].classList.toggle('on',k===a.id)});
+  status.innerHTML='';const s=document.createElement('span');s.textContent=a.id==='itaquera'?'Itaquera é a base da A.M.A. Atendimento rápido por aqui.':`Atendemos ${a.n}. Chame e conte o que você precisa.`;status.appendChild(s);status.appendChild(document.createElement('br'));
+  const l=document.createElement('a');l.className='btn btn--wa btn--sm';l.href=waLink(`Oi, A.M.A Vidros! Moro em ${a.n} e quero um orçamento.`);l.target='_blank';l.rel='noopener';l.innerHTML='<svg aria-hidden="true"><use href="#i-wa"/></svg>Chamar do bairro '+a.n;status.appendChild(l)}
+
+/* =========================================================
+   Tipos de vidro: amostra 3D (sem WebGL: folha de correr)
+   ========================================================= */
+const view=$('#mView'),leaf=$('#leaf'),leafMark=$('#leafMark'),vtMark=$('#vtMark'),vtCta=$('#vtCta'),vtTxt=$('#vtCtaTxt');
+const NOMES={incolor:'incolor',fume:'fumê',verde:'verde',bronze:'bronze',refletivo:'refletivo',jateado:'jateado'};
+let typeHook=null,curType='incolor';
+function setType(v,m){curType=v;$$('.leaf__t',leaf).forEach(l=>l.classList.toggle('on',l.dataset.t===v));leafMark.textContent=vtMark.textContent=m;leaf.classList.toggle('ink-dark',v==='incolor'||v==='jateado'||v==='refletivo');
+  vtTxt.textContent=`Pedir orçamento com vidro ${NOMES[v]}`;vtCta.href=waLink(`Oi, A.M.A Vidros! Quero um orçamento com vidro ${NOMES[v]}.`);typeHook&&typeHook(v)}
+$$('input[name=vt]').forEach(r=>r.addEventListener('change',()=>setType(r.value,r.dataset.mark)));setType('incolor','incolor 8 mm');
+const maxX=()=>view.clientWidth-leaf.offsetWidth;let lx=.35;
+const placeLeaf=(f,anim)=>{lx=clamp(f,0,1);const x=lx*maxX();leaf.setAttribute('aria-valuenow',Math.round(lx*100));if(window.gsap)gsap.to(leaf,{x,duration:anim?.3:0,ease:'power3.out'});else leaf.style.transform=`translateX(${x}px)`};
+placeLeaf(.35);addEventListener('resize',()=>placeLeaf(lx));
+if(window.Draggable&&window.gsap){gsap.registerPlugin(Draggable);window.InertiaPlugin&&gsap.registerPlugin(InertiaPlugin);
+  Draggable.create(leaf,{type:'x',bounds:view,inertia:!!window.InertiaPlugin,allowNativeTouchScrolling:true,
+    onDrag(){lx=this.x/maxX();leaf.setAttribute('aria-valuenow',Math.round(lx*100))},onThrowUpdate(){lx=this.x/maxX()}});
+}else{let dg=false,sx=0,s0=0;leaf.addEventListener('pointerdown',e=>{dg=true;sx=e.clientX;s0=lx;leaf.setPointerCapture(e.pointerId)});
+  leaf.addEventListener('pointermove',e=>{if(dg)placeLeaf(s0+(e.clientX-sx)/maxX())});['pointerup','pointercancel'].forEach(t=>leaf.addEventListener(t,()=>dg=false))}
+leaf.addEventListener('keydown',e=>{const k={ArrowLeft:-.08,ArrowRight:.08,ArrowDown:-.08,ArrowUp:.08}[e.key];if(k!==undefined){e.preventDefault();placeLeaf(lx+k,true)}else if(e.key==='Home'){e.preventDefault();placeLeaf(0,true)}else if(e.key==='End'){e.preventDefault();placeLeaf(1,true)}});
+
+function mostraGL({T,RoomEnvironment,RoundedBoxGeometry}){
+  const host=$('#mGL');let R;try{R=new T.WebGLRenderer({antialias:true})}catch(e){return false}
+  R.setPixelRatio(Math.min(devicePixelRatio||1,1.75));R.toneMapping=T.NeutralToneMapping;host.appendChild(R.domElement);
+  const sc=new T.Scene();sc.background=new T.Color('#0c0d0e');
+  const pm=new T.PMREMGenerator(R);sc.environment=pm.fromScene(new RoomEnvironment(),.04).texture;pm.dispose();
+  const cam=new T.PerspectiveCamera(28,1,.1,80);
+  const sky=new T.CanvasTexture(skyline());sky.colorSpace=T.SRGBColorSpace;sky.anisotropy=8;
+  const back=new T.Mesh(new T.PlaneGeometry(1,1),new T.MeshBasicMaterial({map:sky,toneMapped:false}));back.position.z=-6;sc.add(back);
+  const mat=new T.MeshPhysicalMaterial({color:0xffffff,roughness:.02,metalness:0,transmission:1,thickness:.26,ior:1.52,attenuationColor:new T.Color('#d6f1e6'),attenuationDistance:1.4,specularIntensity:1,envMapIntensity:1.8});
+  const rig=new T.Group();sc.add(rig);
+  const slab=new T.Mesh(new RoundedBoxGeometry(2.2,3,.26,4,.06),mat);slab.position.y=.25;rig.add(slab);
+  const base=new T.Mesh(new RoundedBoxGeometry(1.5,.34,.7,3,.04),new T.MeshStandardMaterial({color:'#0e0e0e',roughness:.38,metalness:.25}));base.position.y=-1.42;rig.add(base);
+  const stTex=new T.CanvasTexture(drawStamp());stTex.colorSpace=T.SRGBColorSpace;
+  const stamp=new T.Mesh(new T.PlaneGeometry(.56,.215),new T.MeshBasicMaterial({map:stTex,transparent:true,opacity:.5,depthWrite:false}));stamp.position.set(-.66,-.98,.132);slab.add(stamp);
+  const L=new T.DirectionalLight('#ffffff',1.6);L.position.set(2,4,5);sc.add(L);
+  const P={incolor:{c:'#ffffff',a:'#d6f1e6',d:1.4,r:.02,m:0,t:1},fume:{c:'#ffffff',a:'#2b2f33',d:.15,r:.03,m:0,t:1},verde:{c:'#ffffff',a:'#3c8e6d',d:.2,r:.03,m:0,t:1},
+    bronze:{c:'#ffffff',a:'#8b5a2b',d:.18,r:.03,m:0,t:1},refletivo:{c:'#c9d6de',a:'#7f98aa',d:.5,r:.035,m:.92,t:.2},jateado:{c:'#ffffff',a:'#f4f8f9',d:3,r:.42,m:0,t:1}};
+  let dirty=true,vis=false,raf=0,rotD=0,vel=0,rotS=0,dragging=false,lx0=0,tw=null;
+  function setT(v){const p=P[v]||P.incolor,o={r:mat.roughness,m:mat.metalness,t:mat.transmission,d:mat.attenuationDistance},c0=mat.color.clone(),a0=mat.attenuationColor.clone(),c1=new T.Color(p.c),a1=new T.Color(p.a),s={k:0};
+    const upd=()=>{const k=s.k;mat.roughness=o.r+(p.r-o.r)*k;mat.metalness=o.m+(p.m-o.m)*k;mat.transmission=o.t+(p.t-o.t)*k;mat.attenuationDistance=Math.exp(Math.log(o.d)+(Math.log(p.d)-Math.log(o.d))*k);mat.color.copy(c0).lerp(c1,k);mat.attenuationColor.copy(a0).lerp(a1,k);dirty=true;kick()};
+    tw&&tw.kill();if(window.gsap&&!reduce){tw=gsap.to(s,{k:1,duration:.75,ease:'power2.out',onUpdate:upd})}else{s.k=1;upd()}}
+  function layout(){const w=view.clientWidth,h=view.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();
+    const t=Math.tan(cam.fov*Math.PI/360),dist=Math.max(3.75/2/t,2.9/2/(t*cam.aspect));cam.position.set(0,.12,dist);cam.lookAt(0,.08,0);
+    const vh=2*(dist+6)*t;back.scale.set(vh*cam.aspect*1.2,vh*1.2,1);dirty=true}
+  function frame(){raf=0;if(!vis)return;if(!dragging&&Math.abs(vel)>1e-4){rotD+=vel;vel*=.93;dirty=true}
+    if(dirty){dirty=false;rig.rotation.y=.32+rotS+rotD;R.render(sc,cam)}raf=requestAnimationFrame(frame)}
+  const kick=()=>{if(!raf&&vis)raf=requestAnimationFrame(frame)};
+  host.addEventListener('pointerdown',e=>{dragging=true;lx0=e.clientX;vel=0;host.setPointerCapture(e.pointerId);host.classList.add('grab')});
+  host.addEventListener('pointermove',e=>{if(!dragging)return;const dx=(e.clientX-lx0)*.008;lx0=e.clientX;rotD+=dx;vel=dx;dirty=true;kick()});
+  ['pointerup','pointercancel'].forEach(t=>host.addEventListener(t,()=>{dragging=false;host.classList.remove('grab');kick()}));
+  if(hasG&&!reduce)ScrollTrigger.create({trigger:view,start:'top bottom',end:'bottom top',onUpdate:s=>{rotS=(s.progress-.5)*1.2;dirty=true;kick()}});
+  new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis){dirty=true;kick()}}).observe(view);
+  addEventListener('resize',()=>{layout();kick()});
+  layout();setT(curType);typeHook=setT;view.classList.add('is-3d');$('#mHint').textContent='Arraste para girar a amostra';R.render(sc,cam);
+  return true;
+}
+T3.then(X=>{let ok=false;if(X){try{ok=mostraGL(X)}catch(e){console.warn(e)}}if(!ok){const im=$('img[data-img="g-vista"]',view);im.src=PHOTOS['g-vista']||skyline().toDataURL('image/jpeg',.85)}});
+
+/* =========================================================
+   Estúdio 3D: gera as imagens de exemplo (box, espelho, janela...)
+   ========================================================= */
+function makeStudio({T,RoomEnvironment,RoundedBoxGeometry,Reflector}){
+  const cv=mkCv(8,8);let R;
+  try{R=new T.WebGLRenderer({canvas:cv,antialias:true,preserveDrawingBuffer:true})}catch(e){return null}
+  R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=.92;
+  const pm=new T.PMREMGenerator(R),env=pm.fromScene(new RoomEnvironment(),.04).texture;pm.dispose();
+  const TX={},keep=new Set();
+  const tx=(id,fn,{srgb=true}={})=>{if(!TX[id]){const t=new T.CanvasTexture(fn());if(srgb)t.colorSpace=T.SRGBColorSpace;t.wrapS=t.wrapT=T.RepeatWrapping;t.anisotropy=8;TX[id]=t;keep.add(t)}return TX[id]};
+  const rep=(t,x,y)=>{const c=t.clone();c.repeat.set(x,y);c.needsUpdate=true;return c};
+  const std=o=>new T.MeshStandardMaterial(o),phys=o=>new T.MeshPhysicalMaterial(o);
+  const glassM=(o={})=>phys(Object.assign({color:0xffffff,roughness:.015,transmission:1,thickness:.03,ior:1.52,attenuationColor:new T.Color('#cdeee2'),attenuationDistance:.8,specularIntensity:1,envMapIntensity:1.15},o));
+  const add=(p,geo,mat,x=0,y=0,z=0,{cast=true,recv=true}={})=>{const m=new T.Mesh(geo,mat);m.position.set(x,y,z);m.castShadow=cast;m.receiveShadow=recv;p.add(m);return m};
+  const B=(w,h,d)=>new T.BoxGeometry(w,h,d),cyl=(r,h,s=24)=>new T.CylinderGeometry(r,r,h,s);
+  const plane=(p,w,h,mat,x,y,z,ry=0,rx=0)=>{const m=add(p,new T.PlaneGeometry(w,h),mat,x,y,z,{cast:false});m.rotation.set(rx,ry,0);return m};
+  const lathe=(pts,s=48)=>new T.LatheGeometry(pts.map(([a,b])=>new T.Vector2(a,b)),s);
+  const UP=new T.Vector3(0,1,0);
+  const key=(sc,{pos,target=[0,0,0],int=2.4,color='#fff4e6',area=4})=>{const L=new T.DirectionalLight(color,int);L.position.set(...pos);L.target.position.set(...target);L.castShadow=true;const s=L.shadow;s.mapSize.set(2048,2048);Object.assign(s.camera,{left:-area,right:area,top:area,bottom:-area,near:.1,far:40});s.bias=-.0004;s.normalBias=.02;sc.add(L,L.target);return L};
+  const hemi=(sc,i,a='#fff8ee',b='#5a5248')=>sc.add(new T.HemisphereLight(a,b,i));
+  function leaves(p,ox,oy,oz,{n=9,h=1,seed=3,spread=.9,color='#3f6b4d',w=.05}={}){
+    const r=rnd(seed),m=std({color,roughness:.6,side:T.DoubleSide});
+    for(let i=0;i<n;i++){const a=i/n*6.283+r()*.5,tilt=.25+r()*spread,len=h*(.45+r()*.45),dir=new T.Vector3(Math.sin(tilt)*Math.sin(a),Math.cos(tilt),Math.sin(tilt)*Math.cos(a));
+      const L=add(p,new T.SphereGeometry(1,14,8),m,ox+dir.x*len*.5,oy+dir.y*len*.5,oz+dir.z*len*.5,{recv:false});L.scale.set(w,len*.5,.012);L.quaternion.setFromUnitVectors(UP,dir);L.rotateY(r()*3)}
+  }
+  function pot(p,x,y,z,{h=.34,r=.17,color='#d9d0c2'}={}){add(p,lathe([[0,0],[r*.85,0],[r,h*.92],[r*1.04,h],[r*.96,h],[0,h*.94]]),std({color,roughness:.85}),x,y,z);return y+h*.95}
+  function plant(p,x,z,{h=1,n=9,seed=3,r=.17,ph=.34,color='#d9d0c2'}={}){const top=pot(p,x,0,z,{h:ph,r,color});leaves(p,x,top,z,{n,h,seed})}
+  function vase(p,x,y,z,{h=.32,color='#efe9dd',stems=4,seed=5}={}){
+    add(p,lathe([[0,0],[.06,0],[.085,h*.35],[.06,h*.8],[.035,h*.92],[.04,h],[.03,h],[0,h*.97]]),std({color,roughness:.6}),x,y,z);
+    const r=rnd(seed),sm=std({color:'#5b4a36',roughness:.9}),lm=std({color:'#6f8a5a',roughness:.7,side:T.DoubleSide});
+    for(let i=0;i<stems;i++){const a=r()*6.283,tilt=.15+r()*.45,len=h*(1.2+r()*.9),dir=new T.Vector3(Math.sin(tilt)*Math.sin(a),Math.cos(tilt),Math.sin(tilt)*Math.cos(a));
+      const s=add(p,cyl(.004,len,6),sm,x+dir.x*len/2,y+h+dir.y*len/2,z+dir.z*len/2);s.quaternion.setFromUnitVectors(UP,dir);
+      for(let k=0;k<7;k++){const t=.3+k*.1,lf=add(p,new T.SphereGeometry(1,10,6),lm,x+dir.x*len*t,y+h+dir.y*len*t,z+dir.z*len*t,{recv:false});lf.scale.set(.022,.012,.006);lf.rotation.set(r()*3,r()*3,r()*3)}}
+  }
+  function books(p,x,y,z,ry=0){const cols=['#2f4a58','#e9e1d0','#b4573f','#1c1c1c'];let yy=y;for(let i=0;i<3;i++){const h=.03+i%2*.012,b=add(p,B(.25-i*.02,h,.18-i*.01),std({color:cols[i],roughness:.8}),x,yy+h/2,z);b.rotation.y=ry+(i-1)*.08;yy+=h}}
+  function wavy(w,h,amp,freq,segs=90){const g=new T.PlaneGeometry(w,h,segs,1),P=g.attributes.position;for(let i=0;i<P.count;i++){const x=P.getX(i);P.setZ(i,Math.sin(x*freq)*amp+Math.sin(x*freq*.27+1)*amp*.45)}g.computeVertexNormals();return g}
+  function wallWithHole(p,mat,{W=8,H=3,x0,x1,y0,y1,d=.2}){
+    const z=-d/2;add(p,B(W/2+x0,H,d),mat,(x0-W/2)/2,H/2,z);add(p,B(W/2-x1,H,d),mat,(x1+W/2)/2,H/2,z);
+    if(y0>0)add(p,B(x1-x0,y0,d),mat,(x0+x1)/2,y0/2,z);add(p,B(x1-x0,H-y1,d),mat,(x0+x1)/2,(y1+H)/2,z);
+  }
+
+  /* ---------- Banheiro com box (ou com cortina) ---------- */
+  function sBath(a,{tone,glass=true,curtain=false,ba=false},{w=800}={}){
+    const sc=new T.Scene(),d=tone==='dark';sc.background=new T.Color(d?'#121314':'#e9e4da');
+    const tw=tx('tw-'+tone,()=>drawTiles(1024,1024,{cols:4,rows:8,base:d?'#203a3c':'#e0d9cb',grout:d?'#0d1819':'#a49a86',gap:5,stagger:true,vary:.05,seed:d?4:6}));
+    const tf=tx('tf-'+tone,()=>drawTiles(1024,1024,{cols:2,rows:2,base:d?'#2e2e2c':'#cfc7b6',grout:d?'#151515':'#a79e8b',gap:6,vary:.04,seed:9}));
+    const pl=tx('pl-'+tone,()=>drawPlaster(1024,1024,d?'#1b1d1e':'#cfc4b1',3));
+    const wallM=(w,h)=>std({map:rep(tw,w/.6,h/.6),roughness:.22});
+    const H=2.6,AW=1.2,AD=.95,Z0=-.3,ZB=Z0-AD,OH=2.25;
+    plane(sc,AW,H,wallM(AW,H),0,H/2,ZB);
+    plane(sc,AD,H,wallM(AD,H),-AW/2,H/2,(Z0+ZB)/2,Math.PI/2);plane(sc,AD,H,wallM(AD,H),AW/2,H/2,(Z0+ZB)/2,-Math.PI/2);
+    const paint=std({map:rep(pl,2,1.5),roughness:.92});
+    plane(sc,3,H,paint,-AW/2-1.5,H/2,Z0);plane(sc,3,H,paint,AW/2+1.5,H/2,Z0);plane(sc,AW,H-OH,paint,0,(H+OH)/2,Z0);
+    plane(sc,AW,AD,std({color:d?'#1a1c1d':'#e6e0d4',roughness:.9}),0,OH,(Z0+ZB)/2,0,Math.PI/2);
+    plane(sc,7.2,5,std({map:rep(tf,12,8.3),roughness:.32}),0,0,Z0+1.55,0,-Math.PI/2);
+    const chrome=std({color:'#e9edef',metalness:1,roughness:.12});
+    const arm=add(sc,cyl(.012,.34),chrome,0,2.1,ZB+.17);arm.rotation.x=Math.PI/2;
+    add(sc,cyl(.12,.02,40),chrome,0,2.08,ZB+.34);
+    add(sc,cyl(.055,.02,32),chrome,0,1.12,ZB+.01).rotation.x=Math.PI/2;add(sc,B(.014,.014,.1),chrome,0,1.12,ZB+.06);
+    add(sc,B(.5,.004,.06),std({color:'#9aa0a3',metalness:.9,roughness:.3}),0,.002,ZB+.62);
+    add(sc,cyl(.032,.2),std({color:'#e9e4d9',roughness:.4}),-.44,.1,ZB+.12);add(sc,cyl(.028,.16),std({color:'#2f4a58',roughness:.4}),-.36,.08,ZB+.1);
+    if(glass){
+      const fr=std({color:d?'#0e0f10':'#c4c9cc',metalness:.7,roughness:.32}),G=glassM(),gh=2.0,gz=Z0-.02;
+      add(sc,B(.62,gh,.008),G,-.29,gh/2+.012,gz-.035,{cast:false});add(sc,B(.62,gh,.008),G,.29,gh/2+.012,gz+.005,{cast:false});
+      add(sc,B(AW,.035,.08),fr,0,gh+.03,gz-.015);add(sc,B(AW,.012,.065),fr,0,.006,gz-.015);
+      add(sc,B(.022,gh,.035),fr,-AW/2+.011,gh/2,gz-.035);add(sc,B(.022,gh,.035),fr,AW/2-.011,gh/2,gz+.005);
+      add(sc,cyl(.011,.36,16),fr,.06,1.05,gz+.05);[.92,1.18].forEach(y=>add(sc,cyl(.006,.04,10),fr,.06,y,gz+.028).rotation.x=Math.PI/2);
+      const st=add(sc,new T.PlaneGeometry(.11,.042),new T.MeshBasicMaterial({map:tx('stamp',drawStamp),transparent:true,opacity:.5,depthWrite:false}),-.5,.1,gz-.03,{cast:false,recv:false});st.renderOrder=2;
+    }
+    if(curtain){
+      add(sc,cyl(.012,AW,16),chrome,0,2.07,Z0-.03).rotation.z=Math.PI/2;
+      for(let i=0;i<10;i++)add(sc,new T.TorusGeometry(.02,.004,8,16),chrome,-.42+i*.1,2.05,Z0-.03);
+      const cu=add(sc,wavy(.98,1.92,.03,34),std({color:'#dfd5bf',roughness:.88,side:T.DoubleSide}),.1,1.08,Z0-.04);cu.castShadow=true;
+      const pd=add(sc,new T.CircleGeometry(1,48),phys({color:'#bdb6a7',roughness:.03,clearcoat:1,transparent:true,opacity:.5}),.3,.003,.25,{cast:false});pd.rotation.x=-Math.PI/2;pd.scale.set(.62,.32,1);
+    }
+    if(!ba||a>1.2){
+      const wood=std({map:rep(tx('wood',()=>drawPlanks(1024,1024,'#8a6a4c',5)),1,1),roughness:.6});
+      add(sc,B(.9,.5,.46),wood,1.45,.62,Z0+.23);add(sc,B(.94,.04,.5),std({color:'#f2efe8',roughness:.25}),1.45,.89,Z0+.25);
+      add(sc,lathe([[0,0],[.12,0],[.19,.1],[.2,.12],[.18,.12],[.11,.03],[0,.03]]),std({color:'#f4f1ea',roughness:.2}),1.45,.91,Z0+.27);
+      add(sc,cyl(.012,.16,12),chrome,1.45,.99,Z0+.07);const sp=add(sc,cyl(.01,.1,12),chrome,1.45,1.06,Z0+.12);sp.rotation.x=Math.PI/2;
+      const mr=new Reflector(new T.CircleGeometry(.33,64),{textureWidth:Math.min(1024,w),textureHeight:Math.min(1024,w),clipBias:.003,color:new T.Color('#c9d1d3')});mr.position.set(1.45,1.62,Z0+.012);sc.add(mr);
+      add(sc,new T.TorusGeometry(.335,.014,12,72),std({color:'#111',roughness:.4}),1.45,1.62,Z0+.014);
+      plant(sc,-1.22,Z0+.38,{h:1.1,n:11,seed:4});
+    }
+    hemi(sc,d?.25:.35);key(sc,{pos:[2.6,3.8,3.2],target:[0,.8,-.6],int:d?1.8:2.6,area:3.5});
+    const pt=new T.PointLight('#ffe2b8',d?6:3.5,4,1.4);pt.position.set(0,2.2,-.78);sc.add(pt);
+    return{scene:sc,pos:ba?[.12,1.3,3.4]:[.55,1.42,3.3],target:[ba?0:.05,1.02,-.55],fw:a<1?1.5:(ba?2.3:3.1),fh:2.35};
+  }
+
+  /* ---------- Espelho (reflexo de verdade) ---------- */
+  function sMirror(a,{shape,tone},{w,h}){
+    const sc=new T.Scene(),d=tone==='dark';sc.background=new T.Color(d?'#121314':'#e3dbcd');
+    const wallM=std({map:rep(tx('plm-'+tone,()=>drawPlaster(1024,1024,d?'#1d2022':'#d8cebd',7)),3,1.2),roughness:.95});
+    plane(sc,8,3.2,wallM,0,1.6,0);
+    plane(sc,8,3.2,std({color:d?'#262a2c':'#cdbfa7',roughness:.95}),0,1.6,5,Math.PI);
+    plane(sc,5,3.2,std({color:d?'#202325':'#d3c8b5',roughness:.95}),-3.5,1.6,2.5,Math.PI/2);plane(sc,5,3.2,std({color:d?'#202325':'#d3c8b5',roughness:.95}),3.5,1.6,2.5,-Math.PI/2);
+    plane(sc,8,5,std({color:'#f3f0ea',roughness:.95}),0,3.2,2.5,0,Math.PI/2);
+    plane(sc,8,5,d?std({color:'#151617',roughness:.45}):std({map:rep(tx('wood2',()=>drawPlanks(1024,1024,'#a88563',8)),4,2.5),roughness:.55}),0,0,2.5,0,-Math.PI/2);
+    add(sc,B(8,.08,.015),std({color:d?'#0f1011':'#f1ede4',roughness:.6}),0,.04,.008);
+    const arch=(W,Hm,y0)=>{const s=new T.Shape();s.moveTo(-W/2,y0);s.lineTo(W/2,y0);s.lineTo(W/2,y0+Hm-W/2);s.absarc(0,y0+Hm-W/2,W/2,0,Math.PI,false);s.lineTo(-W/2,y0);return s};
+    const circ=(r,cy)=>{const s=new T.Shape();s.absarc(0,cy,r,0,Math.PI*2,false);return s};
+    const inner=shape==='arch'?arch(.86,1.62,1.0):circ(.54,1.62),outer=shape==='arch'?arch(.93,1.66,.965):circ(.585,1.62);
+    outer.holes.push(shape==='arch'?arch(.86,1.62,1.0):circ(.54,1.62));
+    const ref=new Reflector(new T.ShapeGeometry(inner,64),{textureWidth:w,textureHeight:Math.round(w/a),clipBias:.003,color:new T.Color(d?'#a2abae':'#cdd4d6')});ref.position.z=.025;sc.add(ref);
+    add(sc,new T.ExtrudeGeometry(outer,{depth:.045,bevelEnabled:false,curveSegments:64}),d?std({color:'#b08d57',metalness:.9,roughness:.3}):std({color:'#121212',roughness:.45}),0,0,0);
+    let blkM;const wood=std({color:d?'#3a2b20':'#8e6c4d',roughness:.55}),blk=std({color:'#111',roughness:.5});
+    add(sc,B(1.4,.035,.36),wood,0,.82,.2);[[-.66,.05],[.66,.05],[-.66,.35],[.66,.35]].forEach(([x,z])=>add(sc,B(.02,.8,.02),blk,x,.4,z));
+    vase(sc,-.38,.84,.2,{h:.3,color:d?'#d7cfc1':'#efe9dd',stems:5,seed:7});books(sc,.32,.84,.2,.1);
+    add(sc,lathe([[0,0],[.05,0],[.09,.04],[.095,.05],[.085,.05],[0,.012]]),std({color:'#b08d57',metalness:.9,roughness:.3}),.02,.84,.26);
+    add(sc,cyl(.012,1.5),blk,-1.7,.75,1.7);add(sc,lathe([[.06,0],[.2,-.22],[.19,-.22],[.05,0]]),std({color:'#efe3c8',roughness:.7,side:T.DoubleSide,emissive:'#ffcf8a',emissiveIntensity:.35}),-1.7,1.62,1.7);
+    const lamp=new T.PointLight('#ffcf8a',d?14:8,8,1.5);lamp.position.set(-1.7,1.45,1.7);sc.add(lamp);
+    const art=mkCv(512,384),ax=art.getContext('2d');ax.fillStyle='#e9e1d0';ax.fillRect(0,0,512,384);ax.fillStyle='#2f4a58';ax.fillRect(40,40,250,304);ax.fillStyle='#b4573f';ax.beginPath();ax.arc(330,170,110,0,6.283);ax.fill();ax.fillStyle='#8FD3F4';ax.fillRect(250,250,220,94);
+    const at=new T.CanvasTexture(art);at.colorSpace=T.SRGBColorSpace;const pic=add(sc,B(1.5,1.1,.04),[blkM=std({color:'#111'}),blkM,blkM,blkM,std({map:at,roughness:.8}),std({map:at,roughness:.8})],-1.0,1.75,4.97);
+    hemi(sc,d?.22:.4);key(sc,{pos:[-4,3,3],target:[0,1,0],int:d?1.4:2.4,area:3});
+    return{scene:sc,pos:[.75,1.45,3.6],target:[0,1.45,0],fw:a<1?1.25:2.0,fh:2.2};
+  }
+
+  /* ---------- Janela com vista ---------- */
+  function sWindow(a){
+    const sc=new T.Scene();sc.background=new T.Color('#d9d2c4');
+    const sky=new T.CanvasTexture(skylineSoft());sky.colorSpace=T.SRGBColorSpace;
+    add(sc,new T.PlaneGeometry(16,8.6),new T.MeshBasicMaterial({map:sky,toneMapped:false}),0,2.1,-7,{cast:false,recv:false});
+    const wall=std({map:rep(tx('plw',()=>drawPlaster(1024,1024,'#d9d1c3',11)),3,1.2),roughness:.92});
+    wallWithHole(sc,wall,{W:8,H:3,x0:-.9,x1:.9,y0:.95,y1:2.2,d:.2});
+    add(sc,B(2.0,.035,.32),std({color:'#f4f1ea',roughness:.3}),0,.9675,.02);
+    const fr=std({color:'#111214',metalness:.6,roughness:.35}),G=glassM();
+    add(sc,B(1.8,.05,.07),fr,0,2.175,-.1);add(sc,B(1.8,.05,.07),fr,0,.975,-.1);add(sc,B(.05,1.25,.07),fr,-.875,1.575,-.1);add(sc,B(.05,1.25,.07),fr,.875,1.575,-.1);
+    const sash=(x,z)=>{add(sc,B(.86,1.12,.006),G,x,1.575,z,{cast:false});add(sc,B(.92,.04,.04),fr,x,2.13,z);add(sc,B(.92,.04,.04),fr,x,1.02,z);add(sc,B(.04,1.15,.04),fr,x-.44,1.575,z);add(sc,B(.04,1.15,.04),fr,x+.44,1.575,z)};
+    sash(-.42,-.125);sash(.12,-.075);
+    plane(sc,7,4,std({map:rep(tx('wood',()=>drawPlanks(1024,1024,'#8a6a4c',5)),3.5,2),roughness:.55}),0,0,2,0,-Math.PI/2);
+    plane(sc,7,4,std({color:'#f3f0ea',roughness:.95}),0,3,2,0,Math.PI/2);
+    add(sc,cyl(.012,1.3,12),std({color:'#111',roughness:.4}),-1.35,2.6,.2).rotation.z=Math.PI/2;
+    add(sc,wavy(.72,2.55,.035,26),std({color:'#ece5d6',roughness:.9,side:T.DoubleSide}),-1.4,1.31,.22);
+    const top=pot(sc,.55,.985,.06,{h:.16,r:.08,color:'#c96f4a'});leaves(sc,.55,top,.06,{n:10,h:.28,seed:8,spread:1.2,w:.035,color:'#58805a'});
+    hemi(sc,.35,'#cfe2ff','#6b5b4b');key(sc,{pos:[-1.6,4.2,-5],target:[.5,0,2.2],int:3.4,color:'#ffd6a2',area:4});
+    return{scene:sc,pos:[.7,1.42,3.6],target:[-.05,1.5,-.2],fw:a<1?1.45:2.4,fh:1.85};
+  }
+
+  /* ---------- Porta de vidro pivotante ---------- */
+  function sDoor(a){
+    const sc=new T.Scene();sc.background=new T.Color('#0d0e0f');
+    wallWithHole(sc,std({map:rep(tx('pld',()=>drawPlaster(1024,1024,'#1a1c1d',13)),3,1.2),roughness:.9}),{W:7,H:3.2,x0:-.5,x1:.5,y0:0,y1:2.3,d:.2});
+    plane(sc,7,8,std({color:'#1e1f20',roughness:.22}),0,0,0,0,-Math.PI/2);
+    const warm=std({map:rep(tx('plw2',()=>drawPlaster(1024,1024,'#c9a07a',15)),2,1),roughness:.9});
+    plane(sc,3.4,3.2,warm,0,1.6,-3.6);plane(sc,3.4,3.2,warm,-1.7,1.6,-1.9,Math.PI/2);plane(sc,3.4,3.2,warm,1.7,1.6,-1.9,-Math.PI/2);
+    plane(sc,3.4,3.4,std({color:'#e9dcc8',roughness:.95}),0,3.2,-1.9,0,Math.PI/2);
+    add(sc,B(2,.01,1.3),std({color:'#b9a07e',roughness:.95}),0,.005,-2.3);
+    const sofa=std({color:'#6f4b36',roughness:.85});
+    add(sc,new RoundedBoxGeometry(1.7,.42,.85,3,.08),sofa,.2,.21,-3.05);add(sc,new RoundedBoxGeometry(1.7,.5,.22,3,.08),sofa,.2,.62,-3.4);
+    add(sc,cyl(.004,.9,6),std({color:'#111'}),-.25,2.75,-2.2);add(sc,new T.SphereGeometry(.14,32,16),std({color:'#ffe3b0',emissive:'#ffcf8a',emissiveIntensity:2.2}),-.25,2.25,-2.2,{cast:false});
+    const p1=new T.PointLight('#ffc98a',22,9,1.4);p1.position.set(-.25,2.05,-2.2);p1.castShadow=true;p1.shadow.mapSize.set(1024,1024);sc.add(p1);
+    const p2=new T.PointLight('#ffd8a8',7,6,1.5);p2.position.set(1,1.4,-1.2);sc.add(p2);
+    const pv=new T.Group();pv.position.set(-.44,0,-.1);pv.rotation.y=.62;sc.add(pv);
+    add(pv,B(.9,2.26,.01),glassM({attenuationDistance:1.2}),.47,1.14,0,{cast:false});
+    const blk=std({color:'#0c0c0c',metalness:.5,roughness:.35});
+    add(pv,B(.12,.03,.05),blk,.06,.015,0);add(pv,B(.12,.03,.05),blk,.06,2.285,0);
+    [-.045,.045].forEach(z=>{add(pv,cyl(.014,1.1,16),blk,.8,1.1,z*1.9);[.7,1.5].forEach(y=>add(pv,cyl(.007,.04,8),blk,.8,y,z).rotation.x=Math.PI/2)});
+    const st=add(pv,new T.PlaneGeometry(.11,.042),new T.MeshBasicMaterial({map:tx('stamp',drawStamp),transparent:true,opacity:.45,depthWrite:false}),.2,.12,.006,{cast:false,recv:false});st.renderOrder=2;
+    hemi(sc,.22,'#d8e4ff','#2a2420');const k=key(sc,{pos:[2.5,3.5,4],target:[0,1,0],int:.7,area:3});k.castShadow=false;
+    return{scene:sc,pos:[.9,1.3,4.2],target:[0,1.2,-.6],fw:a<1?1.35:2.6,fh:2.7};
+  }
+
+  /* ---------- Sacada: guarda-corpo ou fechamento ---------- */
+  function sBalcony(a,{closed}){
+    const sc=new T.Scene();sc.background=new T.Color('#16314a');
+    const sky=new T.CanvasTexture(skylineSoft());sky.colorSpace=T.SRGBColorSpace;
+    add(sc,new T.PlaneGeometry(40,21.5),new T.MeshBasicMaterial({map:sky,toneMapped:false}),0,4.2,-14,{cast:false,recv:false});
+    plane(sc,6,3.8,std({map:rep(tx('deck',()=>drawPlanks(1024,1024,'#7a5a3f',21)),3,2.4),roughness:.6}),0,0,1.7,0,-Math.PI/2);
+    add(sc,B(6,.25,.2),std({color:'#cfc9bd',roughness:.9}),0,-.125,-.1);
+    plane(sc,3.8,2.7,std({map:rep(tx('plb',()=>drawPlaster(1024,1024,'#d9d2c4',17)),2,1.4),roughness:.92}),2.4,1.35,1.7,-Math.PI/2);
+    plane(sc,6,3.8,std({color:'#efebe3',roughness:.95}),0,2.7,1.7,0,Math.PI/2);add(sc,B(6,.22,.22),std({color:'#e3ddd1',roughness:.9}),0,2.59,-.1);
+    const G=glassM({attenuationDistance:.35,envMapIntensity:2.4,attenuationColor:new T.Color('#b9e6d4')}),al=std({color:'#1a1b1c',metalness:.6,roughness:.35}),inox=std({color:'#dfe3e5',metalness:1,roughness:.22});
+    if(!closed){
+      for(let i=0;i<5;i++)add(sc,B(.99,1.02,.012),G,-2+i*1.0,.6,-.05,{cast:false});
+      add(sc,B(5.1,.12,.08),al,0,.06,-.05);const hr=add(sc,cyl(.025,5.1,24),inox,0,1.14,-.05);hr.rotation.z=Math.PI/2;
+      add(sc,B(5.1,.03,.035),al,0,1.105,-.05);
+    }else{
+      for(let i=0;i<6;i++){const x=-2.1+i*.84,z=i%2?-.03:-.08;add(sc,B(.83,2.42,.008),G,x,1.27,z,{cast:false});if(i%2)add(sc,B(.02,.18,.03),al,x-.38,1.1,z+.02)}
+      add(sc,B(5.2,.05,.11),al,0,2.5,-.055);add(sc,B(5.2,.04,.11),al,0,.02,-.055);
+    }
+    plant(sc,1.9,.55,{h:1.4,n:12,seed:12,r:.22,ph:.4});
+    add(sc,cyl(.25,.025,40),std({color:'#111',roughness:.4}),-1.5,.6,1.1);add(sc,cyl(.015,.6,8),std({color:'#111',roughness:.4}),-1.5,.3,1.1);add(sc,cyl(.18,.015,32),std({color:'#111',roughness:.4}),-1.5,.008,1.1);
+    add(sc,lathe([[0,0],[.04,0],[.045,.09],[.04,.09],[0,.01]]),std({color:'#f2eee6',roughness:.4}),-1.45,.6125,1.05);
+    hemi(sc,.4,'#9fc5e8','#7a5a3a');key(sc,{pos:[-4,2.6,-8],target:[1,0,2.5],int:3.2,color:'#ffcf9a',area:5});
+    return{scene:sc,pos:[-2.1,1.5,3.3],target:[.2,1.15,-.3],fw:a<1?1.8:3.4,fh:closed?2.75:2.1};
+  }
+
+  /* ---------- Tampo de vidro ---------- */
+  function sTable(a){
+    const sc=new T.Scene();sc.background=new T.Color('#c9d1cb');
+    plane(sc,10,6,std({color:'#b8c1ba',roughness:.9}),0,0,1,0,-Math.PI/2);plane(sc,10,4,std({map:rep(tx('pls',()=>drawPlaster(1024,1024,'#c9d1cb',19)),3,1.2),roughness:.95}),0,2,-1.6);
+    add(sc,new RoundedBoxGeometry(1.7,.014,.9,2,.006),glassM({thickness:.06,attenuationColor:new T.Color('#8fd6bb'),attenuationDistance:.35}),0,.757,0,{cast:false});
+    const st=std({color:'#121212',metalness:.4,roughness:.4});
+    [[-.72,-.36],[.72,-.36],[-.72,.36],[.72,.36]].forEach(([x,z])=>add(sc,B(.035,.75,.035),st,x,.375,z));
+    [-.36,.36].forEach(z=>add(sc,B(1.48,.03,.03),st,0,.12,z));[-.72,.72].forEach(x=>add(sc,B(.03,.03,.76),st,x,.735,0));
+    vase(sc,-.45,.764,-.12,{h:.3,color:'#b4573f',stems:5,seed:11});books(sc,.38,.764,.08,-.2);
+    add(sc,lathe([[0,0],[.06,0],[.13,.06],[.135,.07],[.125,.07],[0,.015]]),std({color:'#efe9dd',roughness:.5}),.02,.764,.2);
+    hemi(sc,.35);key(sc,{pos:[-2.5,3.5,2],target:[0,.6,0],int:2.8,area:2.5});
+    return{scene:sc,pos:[1.5,1.6,2.8],target:[0,.62,0],fw:a<1?1.25:2.15,fh:1.4};
+  }
+
+  const SC={
+    'g-box':(a,o)=>sBath(a,{tone:'dark'},o),'g-boxclaro':(a,o)=>sBath(a,{tone:'light'},o),
+    depois:(a,o)=>sBath(a,{tone:'light',ba:true},o),antes:(a,o)=>sBath(a,{tone:'light',glass:false,curtain:true,ba:true},o),
+    'g-espelho':(a,o)=>sMirror(a,{shape:'arch',tone:'light'},o),'g-espelho2':(a,o)=>sMirror(a,{shape:'round',tone:'dark'},o),
+    'g-janela':a=>sWindow(a),'g-porta':a=>sDoor(a),'g-sacada':a=>sBalcony(a,{closed:false}),'g-sacada2':a=>sBalcony(a,{closed:true}),'g-tampo':a=>sTable(a)
+  };
+  function dispose(sc){sc.traverse(o=>{if(o.isReflector){o.dispose();return}if(o.geometry)o.geometry.dispose();const ms=o.material?(Array.isArray(o.material)?o.material:[o.material]):[];
+    ms.forEach(m=>{for(const k in m){const v=m[k];if(v&&v.isTexture&&!keep.has(v))v.dispose()}m.dispose()})})}
+  return{render(k,a,w){
+    const b=SC[k];if(!b)return placeholder(k,a,w);
+    const h=Math.round(w/a);R.setPixelRatio(1);R.setSize(w,h,false);
+    const s=b(a,{w,h});s.scene.environment=env;s.scene.environmentIntensity=.5;
+    const cam=new T.PerspectiveCamera(32,a,.05,80),tgt=new T.Vector3(...s.target),dir=new T.Vector3(...s.pos).sub(tgt).normalize(),t=Math.tan(cam.fov*Math.PI/360);
+    cam.position.copy(tgt).addScaledVector(dir,Math.max(s.fh/2/t,s.fw/2/(t*a)));cam.lookAt(tgt);
+    R.render(s.scene,cam);
+    let u=cv.toDataURL('image/webp',.86);if(!u.startsWith('data:image/webp'))u=cv.toDataURL('image/jpeg',.88);
+    dispose(s.scene);return u;
+  }};
+}
+
+/* Brilho único quando o número aparece (sem loop) */
+if(!reduce&&'IntersectionObserver'in window){const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('sheen-on');io.unobserve(en.target)}}),{threshold:.4});$$('[data-sheen]').forEach(el=>io.observe(el))}
+
+onScroll();
+addEventListener('load',()=>{hasG&&ScrollTrigger.refresh()});
+});
+</script>
+
+</body>
+</html>
